@@ -19,11 +19,16 @@ export async function POST(req: NextRequest) {
     const recipientEmail = process.env.EMAIL_TO || emailUser;
 
     const transporter = nodemailer.createTransport({
-      service: "gmail",
+      host: "smtp.gmail.com",
+      port: 465,
+      secure: true,
       auth: {
         user: emailUser,
         pass: emailPass,
       },
+      connectionTimeout: 10000,
+      greetingTimeout: 5000,
+      socketTimeout: 15000,
     });
 
     const mailOptions = {
