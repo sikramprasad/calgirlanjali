@@ -16,6 +16,17 @@ const nextConfig: NextConfig = {
         destination: "https://www.calgirlanjali.in/:path*",
         permanent: true,
       },
+      {
+        source: "/:path*",
+        has: [
+          {
+            type: "host",
+            value: "calgirlanjali.vercel.app",
+          },
+        ],
+        destination: "https://www.calgirlanjali.in/:path*",
+        permanent: true,
+      },
     ];
   },
 };
