@@ -94,19 +94,21 @@ export default function FooterPage() {
             <li><Link href="/location/magarpatta-city" className="hover:text-blue-600 transition-colors">Magarpatta Escorts</Link></li>
             <li><Link href="/location/kharadi" className="hover:text-blue-600 transition-colors">Kharadi Call Girls</Link></li>
             <li><Link href="/location/wagholi" className="hover:text-blue-600 transition-colors">Wagholi Escorts</Link></li>
+            <li><Link href="/location" className="hover:text-blue-600 transition-colors font-semibold">All 25+ Pune Locations →</Link></li>
           </ul>
         </div>
 
-        {/* Column 4: MORE AREAS */}
+        {/* Column 4: BLOG & GUIDES */}
         <div>
           <h3 className="text-sm font-bold uppercase tracking-wider text-blue-600 mb-4">
-            MORE AREAS
+            BLOG &amp; GUIDES
           </h3>
           <ul className="space-y-2.5 text-sm">
-            <li><Link href="/location/balewadi" className="hover:text-blue-600 transition-colors">Balewadi Call Girls</Link></li>
-            <li><Link href="/location/pashan" className="hover:text-blue-600 transition-colors">Pashan Escorts</Link></li>
-            <li><Link href="/location/pimpri-chinchwad" className="hover:text-blue-600 transition-colors">PCMC Escorts</Link></li>
-            <li><Link href="/location" className="hover:text-blue-600 transition-colors font-semibold">View All 25+ Areas →</Link></li>
+            <li><Link href="/blog/guide-to-safe-call-girls-pune" className="hover:text-blue-600 transition-colors">Safe Escorts Guide (2026)</Link></li>
+            <li><Link href="/blog/incall-vs-outcall-pune-escorts" className="hover:text-blue-600 transition-colors">Incall vs Outcall Guide</Link></li>
+            <li><Link href="/blog/russian-models-vip-escorts-pune" className="hover:text-blue-600 transition-colors">Russian Models in Pune</Link></li>
+            <li><Link href="/blog/top-10-escort-locations-pune" className="hover:text-blue-600 transition-colors">Top 10 Escort Locations</Link></li>
+            <li><Link href="/blog" className="hover:text-blue-600 transition-colors font-semibold">All Blog Articles →</Link></li>
           </ul>
         </div>
 

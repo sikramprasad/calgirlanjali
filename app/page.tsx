@@ -91,36 +91,31 @@ const topSearches = [
 ];
 
 const serviceAreas = [
-  "Koregaon Park",
-  "Hinjewadi",
-  "Pune Railway Station",
-  "Swargate",
-  "Pimpri Chinchwad",
-  "Pimple Saudagar",
-  "Baner",
-  "Wakad",
-  "Kalyani Nagar",
-  "Viman Nagar",
-  "Kharadi",
-  "Hadapsar",
-  "Kothrud",
-  "Shivajinagar",
-  "Aundh",
-  "Bhosari",
-  "Chakan",
-  "Pune Camp",
-  "Balewadi",
-  "Bavdhan",
-  "Katraj",
-  "Yerwada",
-  "Wagholi",
-  "Pashan",
-  "Magarpatta City",
-  "FC Road",
-  "Nigdi",
-  "Akurdi",
-  "Kondhwa",
-  "Deccan",
+  { name: "Koregaon Park", slug: "koregaon-park" },
+  { name: "Hinjewadi IT Park", slug: "hinjewadi" },
+  { name: "Pune Railway Station", slug: "pune-railway-station" },
+  { name: "Swargate Bus Stand", slug: "swargate" },
+  { name: "PCMC / Pimpri Chinchwad", slug: "pimpri-chinchwad" },
+  { name: "Pimple Saudagar", slug: "pimple-saudagar" },
+  { name: "Baner High Street", slug: "baner" },
+  { name: "Wakad Escorts", slug: "wakad" },
+  { name: "Kalyani Nagar", slug: "kalyani-nagar" },
+  { name: "Viman Nagar", slug: "viman-nagar" },
+  { name: "Kharadi EON Free Zone", slug: "kharadi" },
+  { name: "Hadapsar", slug: "hadapsar" },
+  { name: "Kothrud", slug: "kothrud" },
+  { name: "Shivajinagar", slug: "shivajinagar" },
+  { name: "Aundh", slug: "aundh" },
+  { name: "Bhosari MIDC", slug: "bhosari" },
+  { name: "Chakan MIDC", slug: "chakan" },
+  { name: "Pune Camp MG Road", slug: "camp-pune" },
+  { name: "Balewadi High Street", slug: "balewadi" },
+  { name: "Bavdhan Chandani Chowk", slug: "bavdhan" },
+  { name: "Katraj Satara Road", slug: "katraj" },
+  { name: "Yerwada Airport Road", slug: "yerwada" },
+  { name: "Wagholi Nagar Road", slug: "wagholi" },
+  { name: "Pashan NDA Road", slug: "pashan" },
+  { name: "Magarpatta City", slug: "magarpatta-city" },
 ];
 
 const seoKeywords = [
@@ -587,28 +582,25 @@ export default function Page() {
             </div>
 
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3">
-              {serviceAreas.map((cityName) => {
-                const slug = cityName.toLowerCase().replace(/\s+/g, "-");
-                return (
-                  <Link
-                    key={cityName}
-                    href={`/location/${slug}`}
-                    className="bg-white rounded-2xl p-4 border border-zinc-200 shadow-2xs hover:shadow-md hover:border-blue-500 hover:-translate-y-0.5 transition-all flex items-center gap-2.5 group cursor-pointer"
+              {serviceAreas.map((area) => (
+                <Link
+                  key={area.slug}
+                  href={`/location/${area.slug}`}
+                  className="bg-white rounded-2xl p-4 border border-zinc-200 shadow-2xs hover:shadow-md hover:border-blue-500 hover:-translate-y-0.5 transition-all flex items-center gap-2.5 group cursor-pointer"
+                >
+                  <svg
+                    className="w-5 h-5 text-blue-500 fill-current group-hover:scale-110 transition-transform flex-shrink-0"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
                   >
-                    <svg
-                      className="w-5 h-5 text-blue-500 fill-current group-hover:scale-110 transition-transform flex-shrink-0"
-                      viewBox="0 0 24 24"
-                      aria-hidden="true"
-                    >
-                      <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
-                    </svg>
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                  </svg>
 
-                    <span className="text-xs sm:text-sm font-semibold text-zinc-800 group-hover:text-blue-600 transition-colors">
-                      {cityName}
-                    </span>
-                  </Link>
-                );
-              })}
+                  <span className="text-xs sm:text-sm font-semibold text-zinc-800 group-hover:text-blue-600 transition-colors">
+                    {area.name}
+                  </span>
+                </Link>
+              ))}
             </div>
           </div>
 
@@ -684,6 +676,100 @@ export default function Page() {
               </div>
             </div>
           </section>
+        </section>
+
+        {/* Latest Blog Guides & Articles Section for Search Crawl Discovery */}
+        <section className="px-4 sm:px-6 lg:px-12 max-w-7xl mx-auto my-12 space-y-6">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-zinc-200 pb-4">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-widest text-blue-600">
+                PUNE ESCORT GUIDES &amp; TIPS
+              </p>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-zinc-900 mt-1">
+                Latest Guides &amp; Insights
+              </h2>
+            </div>
+            <Link
+              href="/blog"
+              className="text-xs font-bold text-blue-600 hover:underline flex items-center gap-1"
+            >
+              View All Articles →
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <Link
+              href="/blog/guide-to-safe-call-girls-pune"
+              className="bg-white rounded-2xl p-5 border border-zinc-200 shadow-2xs hover:shadow-md hover:border-blue-500 hover:-translate-y-0.5 transition-all group flex flex-col justify-between"
+            >
+              <div>
+                <span className="text-[10px] font-bold uppercase tracking-wider text-rose-600 bg-rose-50 px-2.5 py-1 rounded-full">
+                  Safety &amp; Booking
+                </span>
+                <h3 className="text-sm font-bold text-zinc-900 group-hover:text-blue-600 transition-colors mt-3">
+                  Guide to Booking Safe &amp; Verified Call Girls in Pune (2026)
+                </h3>
+                <p className="text-xs text-zinc-500 mt-2 line-clamp-3">
+                  Discover essential safety tips, verification methods, and zero advance payment rules.
+                </p>
+              </div>
+              <span className="text-xs font-semibold text-blue-600 mt-4 block">Read Guide →</span>
+            </Link>
+
+            <Link
+              href="/blog/top-10-escort-locations-pune"
+              className="bg-white rounded-2xl p-5 border border-zinc-200 shadow-2xs hover:shadow-md hover:border-blue-500 hover:-translate-y-0.5 transition-all group flex flex-col justify-between"
+            >
+              <div>
+                <span className="text-[10px] font-bold uppercase tracking-wider text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded-full">
+                  City Guide
+                </span>
+                <h3 className="text-sm font-bold text-zinc-900 group-hover:text-blue-600 transition-colors mt-3">
+                  Top 10 Escort Locations in Pune: Koregaon Park to Hinjewadi
+                </h3>
+                <p className="text-xs text-zinc-500 mt-2 line-clamp-3">
+                  Overview of Pune&apos;s top neighborhoods for executive companionship and hotel outcalls.
+                </p>
+              </div>
+              <span className="text-xs font-semibold text-blue-600 mt-4 block">Read Guide →</span>
+            </Link>
+
+            <Link
+              href="/blog/russian-models-vip-escorts-pune"
+              className="bg-white rounded-2xl p-5 border border-zinc-200 shadow-2xs hover:shadow-md hover:border-blue-500 hover:-translate-y-0.5 transition-all group flex flex-col justify-between"
+            >
+              <div>
+                <span className="text-[10px] font-bold uppercase tracking-wider text-amber-600 bg-amber-50 px-2.5 py-1 rounded-full">
+                  VIP Models
+                </span>
+                <h3 className="text-sm font-bold text-zinc-900 group-hover:text-blue-600 transition-colors mt-3">
+                  Russian Models &amp; VIP Escorts in Pune: Premium Experience
+                </h3>
+                <p className="text-xs text-zinc-500 mt-2 line-clamp-3">
+                  What to expect when booking international companions and VIP models in Pune.
+                </p>
+              </div>
+              <span className="text-xs font-semibold text-blue-600 mt-4 block">Read Guide →</span>
+            </Link>
+
+            <Link
+              href="/blog/incall-vs-outcall-pune-escorts"
+              className="bg-white rounded-2xl p-5 border border-zinc-200 shadow-2xs hover:shadow-md hover:border-blue-500 hover:-translate-y-0.5 transition-all group flex flex-col justify-between"
+            >
+              <div>
+                <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-full">
+                  Booking Tips
+                </span>
+                <h3 className="text-sm font-bold text-zinc-900 group-hover:text-blue-600 transition-colors mt-3">
+                  Incall vs Outcall Escort Service in Pune: Which to Choose?
+                </h3>
+                <p className="text-xs text-zinc-500 mt-2 line-clamp-3">
+                  Compare hotel outcall vs private incall options for privacy, comfort, and convenience.
+                </p>
+              </div>
+              <span className="text-xs font-semibold text-blue-600 mt-4 block">Read Guide →</span>
+            </Link>
+          </div>
         </section>
 
         {/* Detailed Information & In-Depth Local Content */}

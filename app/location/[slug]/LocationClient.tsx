@@ -35,8 +35,8 @@ export default function LocationClient({
               Home
             </Link>
             <span>/</span>
-            <Link href="/product" className="hover:text-[#ff2d55] transition-colors">
-              Pune Escorts
+            <Link href="/location" className="hover:text-[#ff2d55] transition-colors">
+              Pune Locations
             </Link>
             <span>/</span>
             <span className="text-zinc-900 font-semibold">{location.name}</span>

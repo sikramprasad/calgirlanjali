@@ -5,23 +5,31 @@ import Link from "next/link";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
 
-const locationsList = [
-  "Koregaon Park",
-  "Kalyani Nagar",
-  "Viman Nagar",
-  "Hinjewadi",
-  "Baner",
-  "Wakad",
-  "Kothrud",
-  "Shivajinagar",
-  "Aundh",
-  "Magarpatta City",
-  "Kharadi",
-  "FC Road",
-  "Pune Camp",
-  "Senapati Bapat Road",
-  "Balewadi",
-  "Pimple Saudagar",
+const topHeaderLocations = [
+  { name: "Koregaon Park", slug: "koregaon-park" },
+  { name: "Kalyani Nagar", slug: "kalyani-nagar" },
+  { name: "Viman Nagar", slug: "viman-nagar" },
+  { name: "Hinjewadi", slug: "hinjewadi" },
+  { name: "Baner", slug: "baner" },
+  { name: "Wakad", slug: "wakad" },
+  { name: "Kothrud", slug: "kothrud" },
+  { name: "Shivajinagar", slug: "shivajinagar" },
+  { name: "Aundh", slug: "aundh" },
+  { name: "Magarpatta City", slug: "magarpatta-city" },
+  { name: "Kharadi", slug: "kharadi" },
+  { name: "Hadapsar", slug: "hadapsar" },
+  { name: "Pune Railway Station", slug: "pune-railway-station" },
+  { name: "Swargate", slug: "swargate" },
+  { name: "Pimpri Chinchwad", slug: "pimpri-chinchwad" },
+  { name: "Pimple Saudagar", slug: "pimple-saudagar" },
+  { name: "Bhosari MIDC", slug: "bhosari" },
+  { name: "Chakan MIDC", slug: "chakan" },
+  { name: "Pune Camp", slug: "camp-pune" },
+  { name: "Katraj", slug: "katraj" },
+  { name: "Wagholi", slug: "wagholi" },
+  { name: "Pashan", slug: "pashan" },
+  { name: "Bavdhan", slug: "bavdhan" },
+  { name: "Yerwada", slug: "yerwada" },
 ];
 
 const servicesList = [
@@ -92,29 +100,29 @@ export default function HeaderPage() {
 
         {/* Locations Dropdown on Hover */}
         <div className="relative group py-2">
-          <span className="hover:text-blue-600 group-hover:text-blue-600 transition-colors flex items-center gap-1 cursor-pointer">
+          <Link
+            href="/location"
+            className="hover:text-blue-600 group-hover:text-blue-600 transition-colors flex items-center gap-1 cursor-pointer"
+          >
             Locations
             <svg className="w-4 h-4 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
             </svg>
-          </span>
+          </Link>
 
           {/* Locations Hover Card */}
           <div className="absolute top-full left-1/2 -translate-x-1/2 pt-2 hidden group-hover:block z-50 w-[440px]">
             <div className="bg-white border border-blue-100/80 rounded-3xl p-6 sm:p-7 shadow-2xl space-y-4">
               <div className="grid grid-cols-2 gap-x-6 gap-y-2.5 text-xs sm:text-sm font-medium text-zinc-700">
-                {locationsList.map((loc) => {
-                  const slug = loc.toLowerCase().replace(/\s+/g, "-");
-                  return (
-                    <Link
-                      key={loc}
-                      href={`/location/${slug}`}
-                      className="hover:text-blue-600 transition-colors block py-0.5"
-                    >
-                      {loc}
-                    </Link>
-                  );
-                })}
+                {topHeaderLocations.map((item) => (
+                  <Link
+                    key={item.slug}
+                    href={`/location/${item.slug}`}
+                    className="hover:text-blue-600 transition-colors block py-0.5"
+                  >
+                    {item.name}
+                  </Link>
+                ))}
               </div>
               <div className="pt-3 border-t border-zinc-100 text-center">
                 <Link
@@ -215,19 +223,16 @@ export default function HeaderPage() {
             {mobileLocationsOpen && (
               <div className="pl-4 pt-2 space-y-2">
                 <div className="grid grid-cols-2 gap-2 text-xs text-zinc-600">
-                  {locationsList.map((loc) => {
-                    const slug = loc.toLowerCase().replace(/\s+/g, "-");
-                    return (
-                      <Link
-                        key={loc}
-                        href={`/location/${slug}`}
-                        onClick={() => setMenuOpen(false)}
-                        className="hover:text-blue-600 py-1"
-                      >
-                        {loc}
-                      </Link>
-                    );
-                  })}
+                  {topHeaderLocations.map((item) => (
+                    <Link
+                      key={item.slug}
+                      href={`/location/${item.slug}`}
+                      onClick={() => setMenuOpen(false)}
+                      className="hover:text-blue-600 py-1"
+                    >
+                      {item.name}
+                    </Link>
+                  ))}
                 </div>
                 <div className="pt-2 border-t border-zinc-200">
                   <Link

@@ -27,6 +27,57 @@ const nextConfig: NextConfig = {
         destination: "https://www.calgirlanjali.in/:path*",
         permanent: true,
       },
+      // 301 Permanent Redirects for location slug variations / legacy crawls
+      {
+        source: "/location/pune-camp",
+        destination: "/location/camp-pune",
+        permanent: true,
+      },
+      {
+        source: "/location/fc-road",
+        destination: "/location/shivajinagar",
+        permanent: true,
+      },
+      {
+        source: "/location/senapati-bapat-road",
+        destination: "/location/shivajinagar",
+        permanent: true,
+      },
+      {
+        source: "/location/deccan",
+        destination: "/location/shivajinagar",
+        permanent: true,
+      },
+      {
+        source: "/location/nigdi",
+        destination: "/location/pimpri-chinchwad",
+        permanent: true,
+      },
+      {
+        source: "/location/akurdi",
+        destination: "/location/pimpri-chinchwad",
+        permanent: true,
+      },
+      {
+        source: "/location/pcmc",
+        destination: "/location/pimpri-chinchwad",
+        permanent: true,
+      },
+      {
+        source: "/location/kondhwa",
+        destination: "/location/swargate",
+        permanent: true,
+      },
+      {
+        source: "/location/pune-station",
+        destination: "/location/pune-railway-station",
+        permanent: true,
+      },
+      {
+        source: "/location/swargate-bus-stand",
+        destination: "/location/swargate",
+        permanent: true,
+      },
     ];
   },
 };

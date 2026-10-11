@@ -60,6 +60,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: location.metaDescription,
       images: ["/logo.png"],
     },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-video-preview": -1,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+      },
+    },
     other: {
       "geo.region": "IN-MH",
       "geo.placename": `${location.name}, Pune, Maharashtra, India`,
@@ -102,8 +113,8 @@ export default async function LocationPage({ params }: Props) {
       {
         "@type": "ListItem",
         position: 2,
-        name: "Pune Escorts",
-        item: `${siteUrl}/product`,
+        name: "Pune Locations",
+        item: `${siteUrl}/location`,
       },
       {
         "@type": "ListItem",
