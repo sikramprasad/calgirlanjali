@@ -182,15 +182,21 @@ export default async function LocationPage({ params }: Props) {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaBreadcrumb) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(schemaBreadcrumb).replace(/</g, "\\u003c"),
+        }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaFAQ) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(schemaFAQ).replace(/</g, "\\u003c"),
+        }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaLocalBusiness) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(schemaLocalBusiness).replace(/</g, "\\u003c"),
+        }}
       />
       <LocationClient
         location={location}

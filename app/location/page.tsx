@@ -21,9 +21,34 @@ export const metadata: Metadata = {
   },
 };
 
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": siteUrl,
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Pune Locations",
+      "item": `${siteUrl}/location`,
+    },
+  ],
+};
+
 export default function LocationsIndexPage() {
   return (
     <div className="min-h-screen bg-zinc-50 font-sans text-zinc-900 pb-20">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breadcrumbSchema).replace(/</g, "\\u003c"),
+        }}
+      />
       
       {/* Hero Header */}
       <section className="bg-gradient-to-b from-rose-50 via-white to-zinc-50 py-12 px-4 sm:px-6 lg:px-8 border-b border-rose-100">

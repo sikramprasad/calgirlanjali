@@ -206,15 +206,25 @@ export default async function ProductDetailPage({ params }: Props) {
       },
       {
         "@type": "ProfilePage",
-        "@id": canonicalUrl,
+        "@id": `${canonicalUrl}#profilepage`,
         "url": canonicalUrl,
         "name": `${product.name} - ${product.city} Profile`,
-        "description": product.description,
+        "description": product.metaDescription || product.description,
+        "dateCreated": "2026-01-01T00:00:00.000Z",
+        "dateModified": "2026-10-10T00:00:00.000Z",
+        "breadcrumb": {
+          "@id": `${canonicalUrl}#breadcrumb`,
+        },
         "mainEntity": {
           "@type": "Person",
+          "@id": `${canonicalUrl}#person`,
           "name": product.name,
-          "description": product.description,
+          "url": canonicalUrl,
+          "identifier": product.id.toString(),
+          "description": product.metaDescription || product.description,
           "image": imageUrl,
+          "telephone": product.phone,
+          "gender": "Female",
           "address": {
             "@type": "PostalAddress",
             "addressLocality": details.locationDetail,
@@ -222,12 +232,11 @@ export default async function ProductDetailPage({ params }: Props) {
             "postalCode": postalCode,
             "addressCountry": "IN",
           },
-          "telephone": product.phone,
-          "gender": "Female",
         },
       },
       {
         "@type": "BreadcrumbList",
+        "@id": `${canonicalUrl}#breadcrumb`,
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -256,7 +265,9 @@ export default async function ProductDetailPage({ params }: Props) {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+        }}
       />
       <ProductDetailClient product={product} />
     </>

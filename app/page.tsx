@@ -396,7 +396,9 @@ export default function Page() {
     <div className="min-h-screen flex flex-col bg-gray-50 font-sans text-zinc-800 overflow-x-hidden">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(homePageJsonLd) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(homePageJsonLd).replace(/</g, "\\u003c"),
+        }}
       />
       {/* Main Content */}
       <main className="flex-1">

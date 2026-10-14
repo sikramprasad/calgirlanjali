@@ -136,7 +136,9 @@ export default async function BlogPostPage({ params }: Props) {
     <div className="min-h-screen bg-zinc-50 text-zinc-900 font-sans pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+        }}
       />
 
       {/* Header Banner */}
