@@ -1,0 +1,23 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/about/page": "/about",
+  "/api/contact/route": "/api/contact",
+  "/api/whatsapp-click/route": "/api/whatsapp-click",
+  "/blog/[slug]/page": "/blog/[slug]",
+  "/blog/page": "/blog",
+  "/contact/page": "/contact",
+  "/disclaimer/page": "/disclaimer",
+  "/favicon.ico/route": "/favicon.ico",
+  "/helpSupport/page": "/helpSupport",
+  "/location/[slug]/page": "/location/[slug]",
+  "/location/page": "/location",
+  "/page": "/",
+  "/privacyPolicy/page": "/privacyPolicy",
+  "/product/[id]/page": "/product/[id]",
+  "/product/page": "/product",
+  "/robots.txt/route": "/robots.txt",
+  "/security/page": "/security",
+  "/sitemap.xml/route": "/sitemap.xml",
+  "/terms-conditions/page": "/terms-conditions"
+}
