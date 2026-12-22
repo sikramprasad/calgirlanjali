@@ -8,7 +8,7 @@ let totalClickCount = 0;
 export async function POST(req: NextRequest) {
   try {
     const body = await req.json();
-    const { name = "General Inquiry", city = "General", whatsappNumber = "918294107610", count: clientCount } = body;
+    const { name = "General Inquiry", city = "General", whatsappNumber = "919930508064", count: clientCount } = body;
 
     // Increment click counts
     const modelKey = `${name}_${whatsappNumber}`;

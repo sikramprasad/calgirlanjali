@@ -32,14 +32,14 @@ export default function FooterPage() {
           {/* Icon Buttons */}
           <div className="flex items-center gap-3 pt-1">
             <a
-              href={createWhatsAppLink("General Inquiry", "Pune", "918294107610")}
+              href={createWhatsAppLink("General Inquiry", "Pune", "919930508064")}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() =>
                 trackWhatsAppClick({
                   name: "Footer Brand WhatsApp",
                   city: "Pune",
-                  whatsappNumber: "918294107610",
+                  whatsappNumber: "919930508064",
                 })
               }
               aria-label="WhatsApp"
@@ -50,7 +50,7 @@ export default function FooterPage() {
               </svg>
             </a>
             <a
-              href="tel:+918294107610"
+              href="tel:+919930508064"
               aria-label="Call"
               className="w-9 h-9 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 hover:bg-blue-200 transition-colors shadow-sm"
             >
@@ -214,14 +214,14 @@ export default function FooterPage() {
       <div className="fixed bottom-6 right-6 z-50 flex flex-col gap-3">
         {/* WhatsApp Floating Button */}
         <a
-          href={createWhatsAppLink("General Inquiry", "Pune", "918294107610")}
+          href={createWhatsAppLink("General Inquiry", "Pune", "919930508064")}
           target="_blank"
           rel="noopener noreferrer"
           onClick={() =>
             trackWhatsAppClick({
               name: "Anjali",
               city: "Pune",
-              whatsappNumber: "918294107610",
+              whatsappNumber: "919930508064",
             })
           }
           aria-label="Chat on WhatsApp"
@@ -237,7 +237,7 @@ export default function FooterPage() {
 
         {/* Call Floating Button */}
         <a
-          href="tel:+918294107610"
+          href="tel:+919930508064"
           aria-label="Call Now"
           className="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-gradient-to-r from-amber-500 to-orange-500 text-white flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all duration-300 relative group"
         >

@@ -383,7 +383,7 @@ const jsonLd = {
       "logo": `${siteUrl}/images/logo.png`,
       "image": `${siteUrl}/images/firstpage.avif`,
       "description": "Verified VIP Call Girls & Escort Service in Pune, PCMC, Hinjewadi, Pune Bus Stand & Railway Station with direct WhatsApp and phone booking.",
-      "telephone": "+91-8294107610",
+      "telephone": "+91-9930508064",
       "priceRange": "₹₹₹",
       "currenciesAccepted": "INR",
       "paymentAccepted": "Cash, UPI, Online",
@@ -470,7 +470,7 @@ const jsonLd = {
       },
       "contactPoint": {
         "@type": "ContactPoint",
-        "telephone": "+91-8294107610",
+        "telephone": "+91-9930508064",
         "contactType": "customer service",
         "areaServed": "IN",
         "availableLanguage": ["English", "Hindi", "Marathi"],
@@ -485,7 +485,7 @@ const jsonLd = {
           "name": "How can I book a verified call girl in Pune via Anjali Escort Service?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Booking is instant and 100% confidential. Browse our verified models gallery on calgirlanjali, select your preferred companion, and click the WhatsApp or Call button (+91 82941 07610) to confirm your booking within minutes.",
+            "text": "Booking is instant and 100% confidential. Browse our verified models gallery on calgirlanjali, select your preferred companion, and click the WhatsApp or Call button (+91 9930508064) to confirm your booking within minutes.",
           },
         },
         {

@@ -375,7 +375,7 @@ const homePageJsonLd = {
       "provider": {
         "@type": "LocalBusiness",
         "name": "Anjali Escort Service",
-        "telephone": "+91-8294107610",
+        "telephone": "+91-9930508064",
         "url": siteUrl,
       },
       "areaServed": {
@@ -385,7 +385,7 @@ const homePageJsonLd = {
       "availableChannel": {
         "@type": "ServiceChannel",
         "serviceUrl": `${siteUrl}/product`,
-        "servicePhone": "+91-8294107610",
+        "servicePhone": "+91-9930508064",
       },
     },
   ],

@@ -4,7 +4,7 @@ import Link from "next/link";
 export default function HomeBelow() {
   return (
     <section className="py-12 px-4 sm:px-8 max-w-5xl mx-auto space-y-8 text-zinc-700 font-sans leading-relaxed">
-      
+
       {/* Section 1: Call Girls in Pune */}
       <div className="space-y-3">
         <h2 className="text-xl sm:text-2xl font-bold text-[#d62860]">
@@ -92,7 +92,7 @@ export default function HomeBelow() {
           <Link href="/product" className="text-[#d62860] hover:underline font-medium">
             verified companions gallery
           </Link>
-          , select the companion you prefer, and contact us via WhatsApp or phone (+91 82941 07610). Our team is available 24/7 to confirm bookings within minutes.
+          , select the companion you prefer, and contact us via WhatsApp or phone (+91 9930508064). Our team is available 24/7 to confirm bookings within minutes.
         </p>
       </div>
 

@@ -26,7 +26,7 @@ export const puneLocations: LocationSEOData[] = [
     name: "Koregaon Park",
     city: "Pune",
     metaTitle: "Call Girl in Koregaon Park Pune | 24/7 Escort Service Koregaon Park",
-    metaDescription: "Book verified call girls in Koregaon Park Pune. 100% genuine photos, VIP models, independent escorts available 24/7 for 5-star hotel outcalls & private meets. Call +91 82941 07610.",
+    metaDescription: "Book verified call girls in Koregaon Park Pune. 100% genuine photos, VIP models, independent escorts available 24/7 for 5-star hotel outcalls & private meets. Call +91 9930508064.",
     keywords: [
       "Koregaon Park call girl",
       "call girls in Koregaon Park",
@@ -49,7 +49,7 @@ export const puneLocations: LocationSEOData[] = [
     faqs: [
       {
         question: "How to book a verified call girl in Koregaon Park Pune?",
-        answer: "Booking is simple and fast. Browse our verified profiles on calgirlanjali.in, select your preferred companion, and connect via WhatsApp or direct phone call at +91 82941 07610. Your booking is confirmed in 5 minutes with zero upfront advance payment.",
+        answer: "Booking is simple and fast. Browse our verified profiles on calgirlanjali.in, select your preferred companion, and connect via WhatsApp or direct phone call at +91 9930508064. Your booking is confirmed in 5 minutes with zero upfront advance payment.",
       },
       {
         question: "Are outcall services available to 5-star hotels in Koregaon Park?",
@@ -70,7 +70,7 @@ export const puneLocations: LocationSEOData[] = [
     name: "Kalyani Nagar",
     city: "Pune",
     metaTitle: "Call Girl in Kalyani Nagar Pune | Top VIP Escort Service Kalyani Nagar",
-    metaDescription: "Find genuine call girls in Kalyani Nagar Pune. High profile models, independent escorts & 24/7 luxury hotel outcalls near Trump Towers & East Avenue. Call +91 82941 07610.",
+    metaDescription: "Find genuine call girls in Kalyani Nagar Pune. High profile models, independent escorts & 24/7 luxury hotel outcalls near Trump Towers & East Avenue. Call +91 9930508064.",
     keywords: [
       "Kalyani Nagar call girl",
       "call girls in Kalyani Nagar",
@@ -108,7 +108,7 @@ export const puneLocations: LocationSEOData[] = [
     name: "Viman Nagar",
     city: "Pune",
     metaTitle: "Call Girl in Viman Nagar Pune | Premium Escort Service Phoenix Mall",
-    metaDescription: "Verified call girls in Viman Nagar Pune near Phoenix Marketcity & Pune Airport. 24/7 independent escorts, college girls & hotel outcall service. Call +91 82941 07610.",
+    metaDescription: "Verified call girls in Viman Nagar Pune near Phoenix Marketcity & Pune Airport. 24/7 independent escorts, college girls & hotel outcall service. Call +91 9930508064.",
     keywords: [
       "Viman Nagar call girl",
       "call girls in Viman Nagar",
@@ -142,7 +142,7 @@ export const puneLocations: LocationSEOData[] = [
     name: "Hinjewadi",
     city: "Pune",
     metaTitle: "Call Girl in Hinjewadi Pune | IT Park Escort Service Phase 1, 2, 3",
-    metaDescription: "Top call girl service in Hinjewadi Pune IT Park Phase 1, Phase 2, Phase 3. Verified independent companions, corporate escorts & 24/7 hotel outcalls. Call +91 82941 07610.",
+    metaDescription: "Top call girl service in Hinjewadi Pune IT Park Phase 1, Phase 2, Phase 3. Verified independent companions, corporate escorts & 24/7 hotel outcalls. Call +91 9930508064.",
     keywords: [
       "Hinjewadi call girl",
       "call girls in Hinjewadi",
@@ -168,7 +168,7 @@ export const puneLocations: LocationSEOData[] = [
       },
       {
         question: "How can I book a companion in Hinjewadi late at night?",
-        answer: "We operate 24 hours a day. Simply message our WhatsApp line or call +91 82941 07610 for instant midnight bookings.",
+        answer: "We operate 24 hours a day. Simply message our WhatsApp line or call +91 9930508064 for instant midnight bookings.",
       },
     ],
   },
@@ -177,7 +177,7 @@ export const puneLocations: LocationSEOData[] = [
     name: "Baner",
     city: "Pune",
     metaTitle: "Call Girl in Baner Pune | Model Escort Service Baner High Street",
-    metaDescription: "Verified call girl in Baner Pune & Baner High Street. Premium fashion models, college escorts & luxury hotel outcall companions. 100% private. Call +91 82941 07610.",
+    metaDescription: "Verified call girl in Baner Pune & Baner High Street. Premium fashion models, college escorts & luxury hotel outcall companions. 100% private. Call +91 9930508064.",
     keywords: [
       "Baner call girl",
       "call girls in Baner",
@@ -211,7 +211,7 @@ export const puneLocations: LocationSEOData[] = [
     name: "Wakad",
     city: "Pune",
     metaTitle: "Call Girl in Wakad Pune | Fast Escort Service Mumbai-Pune Highway",
-    metaDescription: "Book genuine call girls in Wakad Pune. Verified college escorts, VIP companions & 24/7 outcalls near Mumbai-Pune Expressway & Bhumkar Chowk. Call +91 82941 07610.",
+    metaDescription: "Book genuine call girls in Wakad Pune. Verified college escorts, VIP companions & 24/7 outcalls near Mumbai-Pune Expressway & Bhumkar Chowk. Call +91 9930508064.",
     keywords: [
       "Wakad call girl",
       "call girls in Wakad",
@@ -241,7 +241,7 @@ export const puneLocations: LocationSEOData[] = [
     name: "Kothrud",
     city: "Pune",
     metaTitle: "Call Girl in Kothrud Pune | Independent Escort Service Kothrud",
-    metaDescription: "Verified independent call girls in Kothrud Pune near MIT & Paud Road. Discreet companionship, sweet college escorts & 24/7 hotel outcalls. Call +91 82941 07610.",
+    metaDescription: "Verified independent call girls in Kothrud Pune near MIT & Paud Road. Discreet companionship, sweet college escorts & 24/7 hotel outcalls. Call +91 9930508064.",
     keywords: [
       "Kothrud call girl",
       "call girls in Kothrud",
@@ -271,7 +271,7 @@ export const puneLocations: LocationSEOData[] = [
     name: "Kharadi",
     city: "Pune",
     metaTitle: "Call Girl in Kharadi Pune | EON IT Park Escort Service 24/7",
-    metaDescription: "Book genuine call girls in Kharadi Pune near EON Free Zone & World Trade Centre. 24/7 verified VIP escorts & corporate companions. Call +91 82941 07610.",
+    metaDescription: "Book genuine call girls in Kharadi Pune near EON Free Zone & World Trade Centre. 24/7 verified VIP escorts & corporate companions. Call +91 9930508064.",
     keywords: [
       "Kharadi call girl",
       "call girls in Kharadi",
@@ -301,7 +301,7 @@ export const puneLocations: LocationSEOData[] = [
     name: "Magarpatta City",
     city: "Pune",
     metaTitle: "Call Girl in Magarpatta City Hadapsar Pune | Cybercity Escorts",
-    metaDescription: "Verified call girls in Magarpatta City & Hadapsar Pune. High class IT companions, college escorts & 24/7 hotel outcalls. Call +91 82941 07610.",
+    metaDescription: "Verified call girls in Magarpatta City & Hadapsar Pune. High class IT companions, college escorts & 24/7 hotel outcalls. Call +91 9930508064.",
     keywords: [
       "Magarpatta call girl",
       "Magarpatta City escorts",
@@ -330,7 +330,7 @@ export const puneLocations: LocationSEOData[] = [
     name: "Shivajinagar",
     city: "Pune",
     metaTitle: "Call Girl in Shivajinagar Pune | High Profile Escort Service 24/7",
-    metaDescription: "Elite call girls in Shivajinagar Pune near FC Road & JM Road. Verified VIP models, independent escorts & 24/7 luxury hotel outcalls. Call +91 82941 07610.",
+    metaDescription: "Elite call girls in Shivajinagar Pune near FC Road & JM Road. Verified VIP models, independent escorts & 24/7 luxury hotel outcalls. Call +91 9930508064.",
     keywords: [
       "Shivajinagar call girl",
       "call girls in Shivajinagar",
@@ -351,7 +351,7 @@ export const puneLocations: LocationSEOData[] = [
     faqs: [
       {
         question: "How do I book an escort in central Shivajinagar Pune?",
-        answer: "Connect with us on WhatsApp or call +91 82941 07610. Select your companion and confirm the hotel or address for 30-minute outcall service.",
+        answer: "Connect with us on WhatsApp or call +91 9930508064. Select your companion and confirm the hotel or address for 30-minute outcall service.",
       },
     ],
   },
@@ -360,7 +360,7 @@ export const puneLocations: LocationSEOData[] = [
     name: "Aundh",
     city: "Pune",
     metaTitle: "Call Girl in Aundh Pune | VIP Independent Escort Service Aundh",
-    metaDescription: "Verified call girl in Aundh Pune near Bremen Chowk & Westend Mall. Young independent escorts, college girls & 24/7 hotel outcalls. Call +91 82941 07610.",
+    metaDescription: "Verified call girl in Aundh Pune near Bremen Chowk & Westend Mall. Young independent escorts, college girls & 24/7 hotel outcalls. Call +91 9930508064.",
     keywords: [
       "Aundh call girl",
       "call girls in Aundh",
@@ -390,7 +390,7 @@ export const puneLocations: LocationSEOData[] = [
     name: "Pimpri Chinchwad",
     city: "Pune (PCMC)",
     metaTitle: "Call Girl in Pimpri Chinchwad (PCMC) | Luxury Escort Service",
-    metaDescription: "Verified call girls in Pimpri Chinchwad (PCMC) Pune. Industrial executive escorts, VIP models & 24/7 hotel outcalls across Pimpri, Chinchwad, Nigdi & Bhosari. Call +91 82941 07610.",
+    metaDescription: "Verified call girls in Pimpri Chinchwad (PCMC) Pune. Industrial executive escorts, VIP models & 24/7 hotel outcalls across Pimpri, Chinchwad, Nigdi & Bhosari. Call +91 9930508064.",
     keywords: [
       "Pimpri Chinchwad call girl",
       "PCMC call girl service",
@@ -421,7 +421,7 @@ export const puneLocations: LocationSEOData[] = [
     name: "Wagholi",
     city: "Pune",
     metaTitle: "Call Girl in Wagholi Pune | Affordable Escort Service Nagar Road",
-    metaDescription: "Verified call girls in Wagholi Pune on Nagar Road. Desi college girls, independent escorts & 24/7 hotel outcall booking. Call +91 82941 07610.",
+    metaDescription: "Verified call girls in Wagholi Pune on Nagar Road. Desi college girls, independent escorts & 24/7 hotel outcall booking. Call +91 9930508064.",
     keywords: [
       "Wagholi call girl",
       "call girls in Wagholi",
@@ -450,7 +450,7 @@ export const puneLocations: LocationSEOData[] = [
     name: "Balewadi",
     city: "Pune",
     metaTitle: "Call Girl in Balewadi Pune | Escort Service Balewadi High Street",
-    metaDescription: "Verified call girls in Balewadi Pune near Balewadi High Street & Sports Complex. Luxury models, VIP escorts & 24/7 hotel outcalls. Call +91 82941 07610.",
+    metaDescription: "Verified call girls in Balewadi Pune near Balewadi High Street & Sports Complex. Luxury models, VIP escorts & 24/7 hotel outcalls. Call +91 9930508064.",
     keywords: ["Balewadi call girl", "call girls in Balewadi", "escort service Balewadi", "Balewadi High Street escorts"],
     headline: "Luxury Call Girls & Escorts in Balewadi High Street Pune",
     subheadline: "Top Nightlife Companions near Balewadi High Street & Mahalunge",
@@ -464,7 +464,7 @@ export const puneLocations: LocationSEOData[] = [
     faqs: [
       {
         question: "How to book escorts in Balewadi High Street?",
-        answer: "Call or WhatsApp +91 82941 07610 for instant outcall service in Balewadi.",
+        answer: "Call or WhatsApp +91 9930508064 for instant outcall service in Balewadi.",
       },
     ],
   },
@@ -473,7 +473,7 @@ export const puneLocations: LocationSEOData[] = [
     name: "Pashan",
     city: "Pune",
     metaTitle: "Call Girl in Pashan Pune | College Escorts Pashan Sus Road",
-    metaDescription: "Verified call girls in Pashan Pune near Pashan Lake & Sus Road. Quiet, discreet independent companions & 24/7 outcalls. Call +91 82941 07610.",
+    metaDescription: "Verified call girls in Pashan Pune near Pashan Lake & Sus Road. Quiet, discreet independent companions & 24/7 outcalls. Call +91 9930508064.",
     keywords: ["Pashan call girl", "call girls in Pashan", "escort service Pashan", "Sus road escorts"],
     headline: "Discreet Call Girls & Escorts in Pashan Pune",
     subheadline: "Quiet & Private Companionship near Pashan Lake & Sus Road",
@@ -496,7 +496,7 @@ export const puneLocations: LocationSEOData[] = [
     name: "Pune Railway Station & Bus Stand",
     city: "Pune",
     metaTitle: "Call Girl near Pune Railway Station & Bus Stand | 24/7 Escort Service",
-    metaDescription: "Verified call girls near Pune Railway Station & Pune Bus Stand (ST Stand). 24/7 instant hotel outcalls, VIP companions & cash on delivery. Call +91 82941 07610.",
+    metaDescription: "Verified call girls near Pune Railway Station & Pune Bus Stand (ST Stand). 24/7 instant hotel outcalls, VIP companions & cash on delivery. Call +91 9930508064.",
     keywords: [
       "pune bus stand escort service",
       "pune bus stand call girl",
@@ -532,7 +532,7 @@ export const puneLocations: LocationSEOData[] = [
     name: "Swargate & Swargate Bus Stand",
     city: "Pune",
     metaTitle: "Call Girl in Swargate Pune | Swargate Bus Stand Escort Service 24/7",
-    metaDescription: "Book genuine call girls in Swargate Pune & near Swargate ST Bus Stand. 24/7 independent escorts, college models & hotel outcalls across Satara Road. Call +91 82941 07610.",
+    metaDescription: "Book genuine call girls in Swargate Pune & near Swargate ST Bus Stand. 24/7 independent escorts, college models & hotel outcalls across Satara Road. Call +91 9930508064.",
     keywords: [
       "swargate escort service",
       "swargate call girl",
@@ -558,7 +558,7 @@ export const puneLocations: LocationSEOData[] = [
       },
       {
         question: "How to confirm a call girl booking in Swargate?",
-        answer: "Simply WhatsApp or call us at +91 82941 07610 with your hotel details. We confirm your companion in under 5 minutes.",
+        answer: "Simply WhatsApp or call us at +91 9930508064 with your hotel details. We confirm your companion in under 5 minutes.",
       },
     ],
   },
@@ -567,7 +567,7 @@ export const puneLocations: LocationSEOData[] = [
     name: "Pimple Saudagar",
     city: "Pune (PCMC)",
     metaTitle: "Call Girl in Pimple Saudagar PCMC | VIP Escort Service 24/7",
-    metaDescription: "Verified call girls in Pimple Saudagar & Pimple Nilakh PCMC Pune. Premium college escorts, high class models & 24/7 hotel outcalls near Linear Garden. Call +91 82941 07610.",
+    metaDescription: "Verified call girls in Pimple Saudagar & Pimple Nilakh PCMC Pune. Premium college escorts, high class models & 24/7 hotel outcalls near Linear Garden. Call +91 9930508064.",
     keywords: [
       "Pimple Saudagar call girl",
       "call girls in Pimple Saudagar",
@@ -597,7 +597,7 @@ export const puneLocations: LocationSEOData[] = [
     name: "Chakan MIDC",
     city: "Pune (PCMC)",
     metaTitle: "Call Girl in Chakan MIDC Pune | Industrial VIP Escort Service",
-    metaDescription: "Book verified call girls in Chakan MIDC & PCMC industrial corridor. Executive companions, VIP models & 24/7 hotel outcall service in Chakan. Call +91 82941 07610.",
+    metaDescription: "Book verified call girls in Chakan MIDC & PCMC industrial corridor. Executive companions, VIP models & 24/7 hotel outcall service in Chakan. Call +91 9930508064.",
     keywords: [
       "Chakan call girl",
       "Chakan MIDC escort service",
@@ -626,7 +626,7 @@ export const puneLocations: LocationSEOData[] = [
     name: "Hadapsar",
     city: "Pune",
     metaTitle: "Call Girl in Hadapsar Pune | Top Escort Service Solapur Road",
-    metaDescription: "Verified call girls in Hadapsar Pune near SP Infocity & Solapur Road. 24/7 independent escorts, college girls & hotel outcalls in Hadapsar. Call +91 82941 07610.",
+    metaDescription: "Verified call girls in Hadapsar Pune near SP Infocity & Solapur Road. 24/7 independent escorts, college girls & hotel outcalls in Hadapsar. Call +91 9930508064.",
     keywords: [
       "Hadapsar call girl",
       "call girls in Hadapsar",
@@ -647,7 +647,7 @@ export const puneLocations: LocationSEOData[] = [
     faqs: [
       {
         question: "How to book escorts near SP Infocity Hadapsar?",
-        answer: "Reach out via WhatsApp or call +91 82941 07610 to schedule an outcall companion to your hotel in Hadapsar.",
+        answer: "Reach out via WhatsApp or call +91 9930508064 to schedule an outcall companion to your hotel in Hadapsar.",
       },
     ],
   },
@@ -656,7 +656,7 @@ export const puneLocations: LocationSEOData[] = [
     name: "Bhosari MIDC",
     city: "Pune (PCMC)",
     metaTitle: "Call Girl in Bhosari MIDC PCMC | Executive Escort Service",
-    metaDescription: "Verified call girls in Bhosari MIDC & PCMC. 24/7 VIP companions, independent escorts & hotel outcalls across Bhosari, Moshi & Pune-Nashik Road. Call +91 82941 07610.",
+    metaDescription: "Verified call girls in Bhosari MIDC & PCMC. 24/7 VIP companions, independent escorts & hotel outcalls across Bhosari, Moshi & Pune-Nashik Road. Call +91 9930508064.",
     keywords: [
       "Bhosari call girl",
       "Bhosari MIDC escort service",
@@ -685,7 +685,7 @@ export const puneLocations: LocationSEOData[] = [
     name: "Pune Camp & MG Road",
     city: "Pune",
     metaTitle: "Call Girl in Pune Camp MG Road | Heritage VIP Escort Service",
-    metaDescription: "Verified call girls in Pune Camp & MG Road. High profile models, independent escorts & 24/7 hotel outcalls near East Street & Pune Cantonment. Call +91 82941 07610.",
+    metaDescription: "Verified call girls in Pune Camp & MG Road. High profile models, independent escorts & 24/7 hotel outcalls near East Street & Pune Cantonment. Call +91 9930508064.",
     keywords: [
       "Pune Camp call girl",
       "MG Road call girl pune",
@@ -715,7 +715,7 @@ export const puneLocations: LocationSEOData[] = [
     name: "Katraj",
     city: "Pune",
     metaTitle: "Call Girl in Katraj Pune | College Escort Service Satara Road",
-    metaDescription: "Verified call girls in Katraj Pune near Bharati Vidyapeeth & Katraj Snake Park. Young college escorts, independent companions & 24/7 hotel outcalls. Call +91 82941 07610.",
+    metaDescription: "Verified call girls in Katraj Pune near Bharati Vidyapeeth & Katraj Snake Park. Young college escorts, independent companions & 24/7 hotel outcalls. Call +91 9930508064.",
     keywords: [
       "Katraj call girl",
       "call girls in Katraj",
@@ -744,7 +744,7 @@ export const puneLocations: LocationSEOData[] = [
     name: "Bavdhan",
     city: "Pune",
     metaTitle: "Call Girl in Bavdhan Pune | Discreet Escort Service Chandani Chowk",
-    metaDescription: "Verified call girls in Bavdhan Pune near Chandani Chowk & NDA Road. Premium VIP escorts, independent models & 24/7 hotel outcalls. Call +91 82941 07610.",
+    metaDescription: "Verified call girls in Bavdhan Pune near Chandani Chowk & NDA Road. Premium VIP escorts, independent models & 24/7 hotel outcalls. Call +91 9930508064.",
     keywords: [
       "Bavdhan call girl",
       "call girls in Bavdhan",
@@ -773,7 +773,7 @@ export const puneLocations: LocationSEOData[] = [
     name: "Yerwada",
     city: "Pune",
     metaTitle: "Call Girl in Yerwada Pune | Escort Service Airport Road 24/7",
-    metaDescription: "Verified call girls in Yerwada Pune near Airport Road & Golf Course. VIP companions, independent escorts & 24/7 hotel outcalls. Call +91 82941 07610.",
+    metaDescription: "Verified call girls in Yerwada Pune near Airport Road & Golf Course. VIP companions, independent escorts & 24/7 hotel outcalls. Call +91 9930508064.",
     keywords: [
       "Yerwada call girl",
       "call girls in Yerwada",

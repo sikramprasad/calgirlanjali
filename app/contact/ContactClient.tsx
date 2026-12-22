@@ -50,14 +50,14 @@ export default function ContactClient() {
       }
     } catch (err: any) {
       setStatus("error");
-      setResponseMsg("Network error. Please try reaching us directly on WhatsApp (+91 82941 07610).");
+      setResponseMsg("Network error. Please try reaching us directly on WhatsApp (+91 9930508064).");
     }
   };
 
   return (
     <div className="min-h-screen flex flex-col justify-between bg-white text-zinc-800 font-sans">
       <div className="py-12 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto space-y-10 w-full flex-1">
-        
+
         {/* Header Section */}
         <div className="text-center space-y-2">
           <p className="text-xs font-bold uppercase tracking-widest text-[#ff2d55]">
@@ -77,17 +77,17 @@ export default function ContactClient() {
 
         {/* Contact Action Cards Grid (WhatsApp & Phone Call) */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-2xl mx-auto w-full">
-          
+
           {/* WhatsApp Card */}
           <a
-            href={createWhatsAppLink("Contact Page Inquiry", "Pune", "918294107610")}
+            href={createWhatsAppLink("Contact Page Inquiry", "Pune", "919930508064")}
             target="_blank"
             rel="noopener noreferrer"
             onClick={() =>
               trackWhatsAppClick({
                 name: "Contact Page Inquiry",
                 city: "Pune",
-                whatsappNumber: "918294107610",
+                whatsappNumber: "919930508064",
               })
             }
             className="bg-white border border-emerald-100 rounded-3xl p-8 shadow-sm hover:shadow-md transition-all flex flex-col items-center justify-center text-center group cursor-pointer hover:border-emerald-300"
@@ -100,13 +100,13 @@ export default function ContactClient() {
             <h2 className="text-xl font-bold text-zinc-900">WhatsApp</h2>
             <p className="text-sm text-zinc-500 mt-1">Chat with us instantly</p>
             <span className="mt-3 text-xs font-semibold text-emerald-600 bg-emerald-50 px-3 py-1 rounded-full">
-              +91 82941 07610
+              +91 9930508064
             </span>
           </a>
 
           {/* Phone Call Card */}
           <a
-            href="tel:+918294107610"
+            href="tel:+919930508064"
             className="bg-white border border-pink-200 rounded-3xl p-8 shadow-sm hover:shadow-md transition-all flex flex-col items-center justify-center text-center group cursor-pointer hover:border-pink-300"
           >
             <div className="w-16 h-16 rounded-2xl bg-rose-100/80 text-[#ff2d55] flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
@@ -117,7 +117,7 @@ export default function ContactClient() {
             <h2 className="text-xl font-bold text-[#ff2d55]">Phone Call</h2>
             <p className="text-sm text-zinc-500 mt-1">Call us directly 24/7</p>
             <span className="mt-3 text-xs font-semibold text-rose-600 bg-rose-50 px-3 py-1 rounded-full">
-              +91 82941 07610
+              +91 9930508064
             </span>
           </a>
 

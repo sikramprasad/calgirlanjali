@@ -202,7 +202,7 @@ export default async function BlogPostPage({ params }: Props) {
                 View Models
               </Link>
               <a
-                href="https://wa.me/918294107610?text=Hi%20Anjali%2C%20I%20read%20your%20blog%20and%20want%20to%20book%20a%20companion%20in%20Pune"
+                href="https://wa.me/919930508064?text=Hi%20Anjali%2C%20I%20read%20your%20blog%20and%20want%20to%20book%20a%20companion%20in%20Pune"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-xl transition-all shadow-sm"

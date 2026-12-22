@@ -9,8 +9,8 @@ interface InformProps {
 }
 
 export default function Inform({
-  whatsappUrl = createWhatsAppLink("Inquiry", "Pune", "918294107610"),
-  phoneUrl = "tel:+918294107610",
+  whatsappUrl = createWhatsAppLink("Inquiry", "Pune", "919930508064"),
+  phoneUrl = "tel:+919930508064",
 }: InformProps) {
   return (
     <section className="py-8 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto w-full">
@@ -35,7 +35,7 @@ export default function Inform({
               trackWhatsAppClick({
                 name: "Inform Banner WhatsApp",
                 city: "Pune",
-                whatsappNumber: "918294107610",
+                whatsappNumber: "919930508064",
               })
             }
             className="bg-[#25D366] hover:bg-emerald-600 text-white font-semibold text-sm sm:text-base px-7 py-3 rounded-2xl shadow-sm hover:shadow-md transition-all hover:scale-105 active:scale-95 cursor-pointer inline-flex items-center justify-center"

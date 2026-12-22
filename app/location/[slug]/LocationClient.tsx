@@ -26,7 +26,7 @@ export default function LocationClient({
 
   return (
     <div className="min-h-screen bg-zinc-50 font-sans text-zinc-900 pb-20">
-      
+
       {/* Breadcrumb Bar */}
       <div className="bg-white border-b border-zinc-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
@@ -69,7 +69,7 @@ export default function LocationClient({
               href={createWhatsAppLink(
                 `${location.name} Inquiry`,
                 location.name,
-                "918294107610"
+                "919930508064"
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -77,7 +77,7 @@ export default function LocationClient({
                 trackWhatsAppClick({
                   name: `${location.name} Inquiry`,
                   city: location.name,
-                  whatsappNumber: "918294107610",
+                  whatsappNumber: "919930508064",
                 })
               }
               className="inline-flex items-center gap-2 px-6 py-3.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-2xl shadow-lg shadow-emerald-600/20 hover:scale-105 transition-all cursor-pointer text-sm"
@@ -89,13 +89,13 @@ export default function LocationClient({
             </a>
 
             <a
-              href="tel:+918294107610"
+              href="tel:+919930508064"
               className="inline-flex items-center gap-2 px-6 py-3.5 bg-[#ff2d55] hover:bg-[#e02447] text-white font-bold rounded-2xl shadow-lg shadow-rose-500/20 hover:scale-105 transition-all cursor-pointer text-sm"
             >
               <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
                 <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
               </svg>
-              <span>Call Now: +91 82941 07610</span>
+              <span>Call Now: +91 9930508064</span>
             </a>
           </div>
 
@@ -119,7 +119,7 @@ export default function LocationClient({
 
       {/* Main Container */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 space-y-16">
-        
+
         {/* Available Models Section */}
         <section className="space-y-6">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-zinc-200 pb-4">
@@ -160,7 +160,7 @@ export default function LocationClient({
                       className="object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
-                    
+
                     {/* Status Pill */}
                     <div className="absolute top-3 left-3 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-md text-[10px] font-bold text-white border border-white/20">
                       <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
@@ -189,7 +189,7 @@ export default function LocationClient({
                       href={createWhatsAppLink(
                         `${product.name} (${location.name})`,
                         location.name,
-                        product.whatsappNumber || "918294107610"
+                        product.whatsappNumber || "919930508064"
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -197,7 +197,7 @@ export default function LocationClient({
                         trackWhatsAppClick({
                           name: product.name,
                           city: location.name,
-                          whatsappNumber: product.whatsappNumber || "918294107610",
+                          whatsappNumber: product.whatsappNumber || "919930508064",
                         })
                       }
                       className="flex-1 py-2 bg-emerald-50 hover:bg-emerald-600 text-emerald-700 hover:text-white rounded-xl text-xs font-bold transition-colors text-center cursor-pointer border border-emerald-200"
@@ -205,7 +205,7 @@ export default function LocationClient({
                       WhatsApp
                     </a>
                     <a
-                      href={`tel:${cleanPhone || "+918294107610"}`}
+                      href={`tel:${cleanPhone || "+919930508064"}`}
                       className="flex-1 py-2 bg-rose-50 hover:bg-[#ff2d55] text-rose-700 hover:text-white rounded-xl text-xs font-bold transition-colors text-center cursor-pointer border border-rose-200"
                     >
                       Call Now
@@ -272,7 +272,7 @@ export default function LocationClient({
                 <span className="text-xl font-black text-[#ff2d55]">02</span>
                 <h4 className="font-bold text-sm text-zinc-900">Contact Us</h4>
                 <p className="text-xs text-zinc-500">
-                  Message on WhatsApp or call +91 82941 07610 with your hotel or address.
+                  Message on WhatsApp or call +91 9930508064 with your hotel or address.
                 </p>
               </div>
 

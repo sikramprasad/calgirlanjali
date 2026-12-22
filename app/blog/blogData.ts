@@ -110,7 +110,7 @@ export const blogPosts: BlogPost[] = [
       "For discerning gentlemen looking for luxury companionship, Pune offers a selection of elite international models, including Russian, European, and high-fashion Indian escorts.",
       "These companions are well-traveled, multilingual, and ideal for VIP parties, luxury vacations, and high-profile social galas.",
       "Etiquette & Respect: Mutual respect and polite communication are expected at all times. Professional companions value courteous gentlemen who appreciate fine hospitality.",
-      "Direct Booking: You can book VIP models through Anjali Escort Service by requesting our premium catalogue directly on WhatsApp (+91 82941 07610).",
+      "Direct Booking: You can book VIP models through Anjali Escort Service by requesting our premium catalogue directly on WhatsApp (+91 9930508064).",
       "Pricing & Inclusions: VIP packages include dinner companionship, party hosting, and overnight hotel visits with complete confidentiality.",
     ],
   },

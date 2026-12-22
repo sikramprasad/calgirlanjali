@@ -8,7 +8,7 @@ export interface WhatsAppTrackData {
  * Generates a clean, encoded WhatsApp direct chat link for CalGirl Anjali.
  */
 export function createWhatsAppLink(name?: string, city?: string, whatsappNumber?: string): string {
-  let number = (whatsappNumber || "918294107610").replace(/\D/g, "");
+  let number = (whatsappNumber || "919930508064").replace(/\D/g, "");
   if (number.length === 10) {
     number = `91${number}`;
   }
@@ -28,7 +28,7 @@ export function trackWhatsAppClick(data: WhatsAppTrackData): void {
       (window as unknown as { gtag: Function }).gtag("event", "whatsapp_click", {
         event_category: "WhatsApp",
         event_label: `${data.name || "Unknown"} - ${data.city || "Unknown"}`,
-        value: data.whatsappNumber || "918294107610",
+        value: data.whatsappNumber || "919930508064",
       });
     }
 
@@ -42,7 +42,7 @@ export function trackWhatsAppClick(data: WhatsAppTrackData): void {
         body: JSON.stringify({
           name: data.name || "General Inquiry",
           city: data.city || "General",
-          whatsappNumber: data.whatsappNumber || "918294107610",
+          whatsappNumber: data.whatsappNumber || "919930508064",
         }),
       }).catch((error) => {
         console.error("Failed to send WhatsApp click tracking email:", error);
