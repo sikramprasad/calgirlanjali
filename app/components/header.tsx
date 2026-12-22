@@ -80,6 +80,7 @@ export default function HeaderPage() {
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
           placeholder="Search call girl, city, model..."
+          aria-label="Search call girls, cities, or models"
           className="w-full pl-9 pr-4 py-1.5 text-xs bg-white border border-zinc-200 rounded-full focus:outline-none focus:border-rose-500 focus:ring-1 focus:ring-rose-500 text-zinc-800 placeholder-zinc-400 transition-all shadow-2xs"
         />
         <button type="submit" aria-label="Search" className="absolute left-3 text-zinc-400 hover:text-rose-500">
@@ -197,6 +198,7 @@ export default function HeaderPage() {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search call girl, city, model..."
+              aria-label="Search call girls, cities, or models"
               className="w-full pl-9 pr-4 py-2 text-xs bg-white border border-zinc-200 rounded-xl focus:outline-none focus:border-rose-500 text-zinc-800"
             />
             <button type="submit" aria-label="Search" className="absolute left-3 top-2.5 text-zinc-400">

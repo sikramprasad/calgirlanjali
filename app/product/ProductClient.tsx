@@ -1,8 +1,7 @@
 "use client";
 
-import React, { useState, useEffect, useRef, Suspense } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
 
 import { initialProductsData, ProductItem } from "./productsData";
 import { trackWhatsAppClick, createWhatsAppLink } from "../utils/trackWhatsapp";
@@ -11,12 +10,9 @@ import { trackWhatsAppClick, createWhatsAppLink } from "../utils/trackWhatsapp";
 const BATCH_SIZE = 40;
 
 function ProductContent({ isHomePage = false }: { isHomePage?: boolean }) {
-  const searchParams = useSearchParams();
-  const initialCity = searchParams.get("city") || "All";
-
   const [products] = useState<ProductItem[]>(initialProductsData);
   const [searchTerm, setSearchTerm] = useState("");
-  const [selectedCity, setSelectedCity] = useState(initialCity);
+  const [selectedCity, setSelectedCity] = useState("All");
 
   // Number of products currently visible (starts at 40)
   const [visibleCount, setVisibleCount] = useState(BATCH_SIZE);
@@ -24,11 +20,12 @@ function ProductContent({ isHomePage = false }: { isHomePage?: boolean }) {
   const observerTargetRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
-    const cityParam = searchParams.get("city");
+    const params = new URLSearchParams(window.location.search);
+    const cityParam = params.get("city");
     if (cityParam) {
       setSelectedCity(cityParam);
     }
-  }, [searchParams]);
+  }, []);
 
   // Reset visible count whenever search or city filter changes
   useEffect(() => {
@@ -134,6 +131,7 @@ function ProductContent({ isHomePage = false }: { isHomePage?: boolean }) {
             <input
               type="text"
               placeholder="Search models, city, or profile in Pune..."
+              aria-label="Search models, city, or profile in Pune"
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
               className="w-full pl-10 pr-4 py-2.5 bg-zinc-50 border border-zinc-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#ff2d55] text-zinc-900 placeholder-zinc-400"
@@ -158,6 +156,7 @@ function ProductContent({ isHomePage = false }: { isHomePage?: boolean }) {
             <select
               value={selectedCity}
               onChange={(e) => setSelectedCity(e.target.value)}
+              aria-label="Filter by location"
               className="w-full px-4 py-2.5 bg-zinc-50 border border-zinc-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#ff2d55] text-zinc-900 cursor-pointer font-medium"
             >
               {citiesList.map((city) => (
@@ -356,13 +355,7 @@ function ProductContent({ isHomePage = false }: { isHomePage?: boolean }) {
 export default function ProductClient({ isHomePage = false }: { isHomePage?: boolean }) {
   return (
     <div className="min-h-screen flex flex-col bg-zinc-50 font-sans text-zinc-900">
-      <Suspense fallback={
-        <div className="flex-1 flex items-center justify-center py-20 text-zinc-500">
-          Loading listings...
-        </div>
-      }>
-        <ProductContent isHomePage={isHomePage} />
-      </Suspense>
+      <ProductContent isHomePage={isHomePage} />
     </div>
   );
 }

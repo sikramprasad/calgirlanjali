@@ -8,7 +8,7 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.calgirlanjali.i
 
 export const metadata: Metadata = {
   title: "Call Girls in Pune | Cal Girl Pune | Anjali Escort Service (24/7 VIP Models)",
-  description: "Pune's #1 trusted escort service & call girls in Pune & PCMC. 100% verified VIP companions, cash on delivery, zero advance & 24/7 hotel outcalls across Hinjewadi, Koregaon Park, Baner & Viman Nagar.",
+  description: "Pune's trusted escort service & call girls in Pune & PCMC. Verified VIP companions, cash on delivery, zero advance & 24/7 hotel outcalls across Hinjewadi, Koregaon Park, Baner & Viman Nagar.",
   keywords: [
     "cal girl",
     "call girl",
@@ -401,7 +401,7 @@ export default function Page() {
         }}
       />
       {/* Main Content */}
-      <main className="flex-1">
+      <div className="flex-1">
         {/* Hero Section */}
         <section className="py-6 sm:py-8 px-4 sm:px-6 lg:px-12 max-w-7xl mx-auto">
           <div className="relative bg-white rounded-3xl p-6 sm:p-10 lg:p-12 shadow-xl border border-zinc-200 overflow-hidden">
@@ -420,15 +420,15 @@ export default function Page() {
 
                 {/* Main Heading */}
                 <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.15] text-zinc-900">
-                  <span className="block">Cal girl Pune &amp;</span>
+                  <span className="block">Call Girls in Pune &amp;{" "}</span>
                   <span className="bg-gradient-to-r from-blue-600 via-blue-500 to-cyan-500 bg-clip-text text-transparent block mt-1">
-                    Escort Service in Pune
+                    VIP Escort Service
                   </span>
                 </h1>
 
                 {/* Description */}
                 <p className="text-base sm:text-lg text-zinc-600 max-w-xl leading-relaxed">
-                  Pune&apos;s leading 24/7 verified escort service and call girl Pune &amp; PCMC. Discover sophisticated, discreet, and independent VIP companions for hotel outcalls and private meets with zero upfront fees.
+                  Pune&apos;s 24/7 verified escort service in Pune &amp; PCMC. Discover sophisticated, discreet, and independent VIP companions for hotel outcalls and private meets with zero upfront fees.
                 </p>
 
                 {/* Buttons */}
@@ -462,22 +462,22 @@ export default function Page() {
                 </div>
 
                 {/* Stats */}
-                <div className="pt-6 border-t border-zinc-200 flex items-center gap-8 sm:gap-14 text-left">
+                <div className="pt-6 border-t border-zinc-200 flex flex-wrap items-center gap-6 sm:gap-12 text-left">
                   <div>
                     <div className="text-2xl sm:text-3xl font-extrabold text-zinc-900">
-                      50+
+                      100%
                     </div>
                     <div className="text-xs text-zinc-500 font-medium mt-0.5">
-                      Verified Models
+                      Verified Profiles
                     </div>
                   </div>
 
                   <div>
                     <div className="text-2xl sm:text-3xl font-extrabold text-zinc-900">
-                      1500+
+                      Zero
                     </div>
                     <div className="text-xs text-zinc-500 font-medium mt-0.5">
-                      Happy Clients
+                      Advance Payment
                     </div>
                   </div>
 
@@ -664,21 +664,8 @@ export default function Page() {
               </p>
 
               <p className="text-sm sm:text-base text-zinc-600 leading-relaxed">
-                Browse available profiles, explore different companion categories and use the location links above to find listings relevant to your preferred area. Each profile is 100% verified with direct phone and WhatsApp booking.
+                Browse available profiles, explore different companion categories and use the location links above to find listings relevant to your preferred area. Each profile is verified with direct phone and WhatsApp booking.
               </p>
-
-              {/* SEO Keyword Tags with Real Links */}
-              <div className="pt-4 flex flex-wrap justify-center gap-2">
-                {seoKeywords.map((keyword) => (
-                  <Link
-                    key={keyword}
-                    href="/product"
-                    className="px-3.5 py-1.5 rounded-full bg-blue-50 text-blue-700 text-xs font-medium border border-blue-100 hover:bg-blue-100 transition-colors"
-                  >
-                    {keyword}
-                  </Link>
-                ))}
-              </div>
             </div>
           </section>
         </section>
@@ -781,7 +768,7 @@ export default function Page() {
         <div className="bg-white text-zinc-800 border-t border-zinc-200">
           <HomeBelow />
         </div>
-      </main>
+      </div>
     </div>
   );
 }

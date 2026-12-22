@@ -11,7 +11,7 @@ export default function HomeBelow() {
           Call Girls in Pune — Verified Escort Service 24/7
         </h2>
         <p className="text-sm sm:text-base text-zinc-600 leading-relaxed font-normal">
-          Looking for trusted <strong className="font-semibold text-zinc-800">call girls in Pune</strong>? Anjali Escort Service is Pune&apos;s most reliable <strong className="font-semibold text-zinc-800">escort service</strong> — featuring 60+ verified companions available for incall and outcall across all major Pune locations. Whether you&apos;re searching for <strong className="font-semibold text-zinc-800">escorts in Pune</strong> for a corporate event, dinner date, or private companionship, our handpicked models deliver an experience that exceeds expectations. All profiles are 100% real with verified photos — no fakes, no surprises, and zero upfront advance payment.
+          Looking for trusted <strong className="font-semibold text-zinc-800">call girls in Pune</strong>? Anjali Escort Service is Pune&apos;s reliable <strong className="font-semibold text-zinc-800">escort service</strong> — featuring verified companions available for incall and outcall across all major Pune locations. Whether you&apos;re searching for <strong className="font-semibold text-zinc-800">escorts in Pune</strong> for a corporate event, dinner date, or private companionship, our handpicked models deliver an experience that exceeds expectations. All profiles are real with verified photos — no fakes, no surprises, and zero upfront advance payment.
         </p>
       </div>
 
