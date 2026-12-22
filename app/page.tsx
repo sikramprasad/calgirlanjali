@@ -501,6 +501,8 @@ export default function Page() {
                     width={800}
                     height={960}
                     loading="eager"
+                    fetchPriority="high"
+                    decoding="async"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />
 
@@ -550,6 +552,7 @@ export default function Page() {
                       width={176}
                       height={208}
                       loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent pointer-events-none" />
@@ -565,7 +568,7 @@ export default function Page() {
 
         {/* Product Component - Real interactive listings */}
         <section className="py-8">
-          <ProductClient />
+          <ProductClient isHomePage={true} />
         </section>
 
         {/* Popular Areas Section */}

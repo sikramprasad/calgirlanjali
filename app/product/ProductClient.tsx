@@ -10,7 +10,7 @@ import { trackWhatsAppClick, createWhatsAppLink } from "../utils/trackWhatsapp";
 // Number of products to load per batch on scroll (renders all profiles so search crawlers discover all product links)
 const BATCH_SIZE = 40;
 
-function ProductContent() {
+function ProductContent({ isHomePage = false }: { isHomePage?: boolean }) {
   const searchParams = useSearchParams();
   const initialCity = searchParams.get("city") || "All";
 
@@ -107,15 +107,21 @@ function ProductContent() {
   }, [hasMore, filteredProducts.length]);
 
   return (
-    <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-3 space-y-4">
+    <div className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-3 space-y-4">
 
       {/* Search & Location Filter Header */}
       <div className="bg-white p-3.5 sm:p-4 rounded-2xl shadow-xs border border-zinc-200 space-y-3">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
-            <h1 className="text-xl sm:text-2xl font-extrabold text-[#ff2d55] tracking-tight">
-              Listings in Pune
-            </h1>
+            {isHomePage ? (
+              <h2 className="text-xl sm:text-2xl font-extrabold text-[#ff2d55] tracking-tight">
+                Listings in Pune
+              </h2>
+            ) : (
+              <h1 className="text-xl sm:text-2xl font-extrabold text-[#ff2d55] tracking-tight">
+                Listings in Pune
+              </h1>
+            )}
             <p className="text-xs sm:text-sm text-zinc-500 mt-0.5">
               Showing verified companion profiles in Pune. Click profile to view full details.
             </p>
@@ -226,6 +232,10 @@ function ProductContent() {
                     <img
                       src={modelImg}
                       alt={`${product.name} - Cal Girl Pune & Escort in ${product.city}`}
+                      width={400}
+                      height={500}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-700 ease-out"
                       onError={(e) => {
                         e.currentTarget.src = fallbackImg;
@@ -339,11 +349,11 @@ function ProductContent() {
           </div>
         </div>
       )}
-    </main>
+    </div>
   );
 }
 
-export default function ProductClient() {
+export default function ProductClient({ isHomePage = false }: { isHomePage?: boolean }) {
   return (
     <div className="min-h-screen flex flex-col bg-zinc-50 font-sans text-zinc-900">
       <Suspense fallback={
@@ -351,7 +361,7 @@ export default function ProductClient() {
           Loading listings...
         </div>
       }>
-        <ProductContent />
+        <ProductContent isHomePage={isHomePage} />
       </Suspense>
     </div>
   );

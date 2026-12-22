@@ -47,9 +47,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: "website",
       images: [
         {
-          url: "/logo.png",
-          width: 800,
-          height: 600,
+          url: "/images/firstpage.avif",
+          width: 1200,
+          height: 630,
           alt: `${location.name} Call Girls & Escorts`,
         },
       ],
@@ -58,7 +58,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       card: "summary_large_image",
       title: location.metaTitle,
       description: location.metaDescription,
-      images: ["/logo.png"],
+      images: ["/images/firstpage.avif"],
     },
     robots: {
       index: true,
