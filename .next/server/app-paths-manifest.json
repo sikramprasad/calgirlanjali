@@ -1,0 +1,23 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/about/page": "app/about/page.js",
+  "/api/contact/route": "app/api/contact/route.js",
+  "/api/whatsapp-click/route": "app/api/whatsapp-click/route.js",
+  "/blog/[slug]/page": "app/blog/[slug]/page.js",
+  "/blog/page": "app/blog/page.js",
+  "/contact/page": "app/contact/page.js",
+  "/disclaimer/page": "app/disclaimer/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/helpSupport/page": "app/helpSupport/page.js",
+  "/location/[slug]/page": "app/location/[slug]/page.js",
+  "/location/page": "app/location/page.js",
+  "/page": "app/page.js",
+  "/privacyPolicy/page": "app/privacyPolicy/page.js",
+  "/product/[id]/page": "app/product/[id]/page.js",
+  "/product/page": "app/product/page.js",
+  "/robots.txt/route": "app/robots.txt/route.js",
+  "/security/page": "app/security/page.js",
+  "/sitemap.xml/route": "app/sitemap.xml/route.js",
+  "/terms-conditions/page": "app/terms-conditions/page.js"
+}
