@@ -24,8 +24,9 @@ export function createWhatsAppLink(name?: string, city?: string, whatsappNumber?
 export function trackWhatsAppClick(data: WhatsAppTrackData): void {
   try {
     // 1. Google Analytics tracking if gtag is available
-    if (typeof window !== "undefined" && typeof (window as unknown as { gtag?: Function }).gtag === "function") {
-      (window as unknown as { gtag: Function }).gtag("event", "whatsapp_click", {
+    type GtagWindow = Window & { gtag?: (...args: unknown[]) => void };
+    if (typeof window !== "undefined" && typeof (window as GtagWindow).gtag === "function") {
+      (window as GtagWindow).gtag?.("event", "whatsapp_click", {
         event_category: "WhatsApp",
         event_label: `${data.name || "Unknown"} - ${data.city || "Unknown"}`,
         value: data.whatsappNumber || "919930508064",

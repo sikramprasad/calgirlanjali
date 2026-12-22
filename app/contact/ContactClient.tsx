@@ -48,7 +48,7 @@ export default function ContactClient() {
         setStatus("error");
         setResponseMsg(data.error || "Failed to submit inquiry. Please contact us directly on WhatsApp or Call.");
       }
-    } catch (err: any) {
+    } catch {
       setStatus("error");
       setResponseMsg("Network error. Please try reaching us directly on WhatsApp (+91 9930508064).");
     }

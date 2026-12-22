@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { ProductItem, initialProductsData } from "../productsData";
-import { getModelSpecsAndDetails, getProductIndex } from "./data";
+import { getModelSpecsAndDetails } from "./data";
 import { trackWhatsAppClick, createWhatsAppLink } from "../../utils/trackWhatsapp";
 
 interface ProductDetailClientProps {

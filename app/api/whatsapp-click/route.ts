@@ -104,10 +104,11 @@ export async function POST(req: NextRequest) {
       count: currentModelCount,
       totalCount: totalClickCount,
     });
-  } catch (error: any) {
+  } catch (error: unknown) {
     console.error("Error in whatsapp-click route:", error);
+    const message = error instanceof Error ? error.message : "Failed to send email";
     return NextResponse.json(
-      { success: false, error: error.message || "Failed to send email" },
+      { success: false, error: message },
       { status: 500 }
     );
   }

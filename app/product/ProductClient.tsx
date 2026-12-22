@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState, useEffect, useRef } from "react";
+import React, { useState, useEffect, useRef, Suspense } from "react";
+import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -11,27 +12,25 @@ import { trackWhatsAppClick, createWhatsAppLink } from "../utils/trackWhatsapp";
 const BATCH_SIZE = 40;
 
 function ProductContent({ isHomePage = false }: { isHomePage?: boolean }) {
+  const searchParams = useSearchParams();
   const [products] = useState<ProductItem[]>(initialProductsData);
   const [searchTerm, setSearchTerm] = useState("");
-  const [selectedCity, setSelectedCity] = useState("All");
+  const [selectedCity, setSelectedCity] = useState(() => searchParams.get("city") || "All");
 
   // Number of products currently visible (starts at 40)
   const [visibleCount, setVisibleCount] = useState(BATCH_SIZE);
 
   const observerTargetRef = useRef<HTMLDivElement | null>(null);
 
-  useEffect(() => {
-    const params = new URLSearchParams(window.location.search);
-    const cityParam = params.get("city");
-    if (cityParam) {
-      setSelectedCity(cityParam);
-    }
-  }, []);
-
-  // Reset visible count whenever search or city filter changes
-  useEffect(() => {
+  const handleSearchChange = (value: string) => {
+    setSearchTerm(value);
     setVisibleCount(BATCH_SIZE);
-  }, [searchTerm, selectedCity]);
+  };
+
+  const handleCityChange = (city: string) => {
+    setSelectedCity(city);
+    setVisibleCount(BATCH_SIZE);
+  };
 
   // List of all 30 Pune locations
   const citiesList = [
@@ -134,7 +133,7 @@ function ProductContent({ isHomePage = false }: { isHomePage?: boolean }) {
               placeholder="Search models, city, or profile in Pune..."
               aria-label="Search models, city, or profile in Pune"
               value={searchTerm}
-              onChange={(e) => setSearchTerm(e.target.value)}
+              onChange={(e) => handleSearchChange(e.target.value)}
               className="w-full pl-10 pr-4 py-2.5 bg-zinc-50 border border-zinc-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#ff2d55] text-zinc-900 placeholder-zinc-400"
             />
             <svg
@@ -156,7 +155,7 @@ function ProductContent({ isHomePage = false }: { isHomePage?: boolean }) {
           <div>
             <select
               value={selectedCity}
-              onChange={(e) => setSelectedCity(e.target.value)}
+              onChange={(e) => handleCityChange(e.target.value)}
               aria-label="Filter by location"
               className="w-full px-4 py-2.5 bg-zinc-50 border border-zinc-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#ff2d55] text-zinc-900 cursor-pointer font-medium"
             >
@@ -175,7 +174,7 @@ function ProductContent({ isHomePage = false }: { isHomePage?: boolean }) {
           {citiesList.slice(0, 10).map((city) => (
             <button
               key={city}
-              onClick={() => setSelectedCity(city)}
+              onClick={() => handleCityChange(city)}
               className={`px-3 py-1 text-xs rounded-full border shrink-0 transition-colors ${selectedCity === city
                 ? "bg-[#ff2d55] text-white border-[#ff2d55] font-semibold"
                 : "bg-zinc-50 border-zinc-200 text-zinc-700 hover:border-rose-400"
@@ -201,8 +200,8 @@ function ProductContent({ isHomePage = false }: { isHomePage?: boolean }) {
           </p>
           <button
             onClick={() => {
-              setSelectedCity("All");
-              setSearchTerm("");
+              handleCityChange("All");
+              handleSearchChange("");
             }}
             className="mt-2 px-4 py-2 bg-[#ff2d55] hover:bg-[#e02447] text-white font-semibold text-xs rounded-xl transition-colors"
           >
@@ -351,7 +350,9 @@ function ProductContent({ isHomePage = false }: { isHomePage?: boolean }) {
 export default function ProductClient({ isHomePage = false }: { isHomePage?: boolean }) {
   return (
     <div className="min-h-screen flex flex-col bg-zinc-50 font-sans text-zinc-900">
-      <ProductContent isHomePage={isHomePage} />
+      <Suspense fallback={null}>
+        <ProductContent isHomePage={isHomePage} />
+      </Suspense>
     </div>
   );
 }

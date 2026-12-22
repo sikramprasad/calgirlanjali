@@ -105,10 +105,11 @@ export async function POST(req: NextRequest) {
       success: true,
       message: "Your inquiry has been received! Our support representative will contact you shortly.",
     });
-  } catch (error: any) {
+  } catch (error: unknown) {
     console.error("Error in contact form route:", error);
+    const message = error instanceof Error ? error.message : "Failed to submit inquiry";
     return NextResponse.json(
-      { success: false, error: error.message || "Failed to submit inquiry" },
+      { success: false, error: message },
       { status: 500 }
     );
   }

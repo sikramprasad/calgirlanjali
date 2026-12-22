@@ -85,8 +85,8 @@ export default async function BlogPostPage({ params }: Props) {
         "@id": `${canonicalUrl}#article`,
         "headline": post.title,
         "description": post.metaDescription,
-        "datePublished": "2026-09-01T08:00:00+05:30",
-        "dateModified": "2026-09-01T08:00:00+05:30",
+        "datePublished": new Date(post.date).toISOString(),
+        "dateModified": new Date(post.date).toISOString(),
         "inLanguage": "en-IN",
         "mainEntityOfPage": canonicalUrl,
         "author": {
