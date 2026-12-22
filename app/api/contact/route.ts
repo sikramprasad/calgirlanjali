@@ -1,17 +1,25 @@
 import { NextRequest, NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 
+function escapeHtml(str: string): string {
+  return String(str)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
 export async function POST(req: NextRequest) {
   try {
     const body = await req.json();
-    const {
-      name = "Anonymous",
-      phone = "Not provided",
-      area = "Pune",
-      serviceType = "General Escort Service",
-      preferredTime = "As soon as possible",
-      message = "",
-    } = body;
+    const name = escapeHtml(body.name || "Anonymous");
+    const phone = escapeHtml(body.phone || "Not provided");
+    const rawPhone = String(body.phone || "").replace(/\D/g, "");
+    const area = escapeHtml(body.area || "Pune");
+    const serviceType = escapeHtml(body.serviceType || "General Escort Service");
+    const preferredTime = escapeHtml(body.preferredTime || "As soon as possible");
+    const message = escapeHtml(body.message || "");
 
     // Read credentials from process.env
     const emailUser = process.env.EMAIL_USER || "homelander62056@gmail.com";
@@ -58,7 +66,7 @@ export async function POST(req: NextRequest) {
               <td style="padding: 12px; border: 1px solid #e5e7eb; color: #059669; font-weight: bold;">
                 <a href="tel:${phone}" style="color: #059669; text-decoration: none;">${phone}</a> 
                 &nbsp;|&nbsp; 
-                <a href="https://wa.me/${phone.replace(/\\D/g, "")}" style="color: #25D366; text-decoration: underline;">Open WhatsApp</a>
+                <a href="https://wa.me/${rawPhone}" style="color: #25D366; text-decoration: underline;">Open WhatsApp</a>
               </td>
             </tr>
             <tr style="background-color: #f9fafb;">
@@ -87,7 +95,7 @@ export async function POST(req: NextRequest) {
             <a href="tel:${phone}" style="display: inline-block; background-color: #e11d48; color: #ffffff; padding: 12px 24px; border-radius: 8px; font-weight: bold; text-decoration: none; font-size: 14px; margin-right: 10px;">
               📞 Call Client Now
             </a>
-            <a href="https://wa.me/${phone.replace(/\\D/g, "")}" style="display: inline-block; background-color: #25D366; color: #ffffff; padding: 12px 24px; border-radius: 8px; font-weight: bold; text-decoration: none; font-size: 14px;">
+            <a href="https://wa.me/${rawPhone}" style="display: inline-block; background-color: #25D366; color: #ffffff; padding: 12px 24px; border-radius: 8px; font-weight: bold; text-decoration: none; font-size: 14px;">
               💬 WhatsApp Client
             </a>
           </div>

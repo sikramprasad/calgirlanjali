@@ -279,7 +279,7 @@ export default function ContactClient() {
               )}
             </button>
             <p className="text-[11px] text-zinc-400 text-center">
-              100% Privacy &amp; Data Protection Guaranteed. Zero upfront payment required.
+              Inquiries are handled discreetly and used only to respond to your request. Zero upfront payment required.
             </p>
           </form>
         </div>
@@ -296,7 +296,7 @@ export default function ContactClient() {
             </div>
             <div className="flex items-center justify-center gap-2 bg-white p-3.5 rounded-xl border border-rose-100/80 shadow-2xs text-center">
               <span className="text-rose-500 font-bold">•</span>
-              <span><strong>Discretion:</strong> Guaranteed privacy &amp; total confidentiality.</span>
+              <span><strong>Discretion:</strong> Inquiries are handled discreetly and kept private.</span>
             </div>
             <div className="flex items-center justify-center gap-2 bg-white p-3.5 rounded-xl border border-rose-100/80 shadow-2xs text-center">
               <span className="text-rose-500 font-bold">•</span>
@@ -320,7 +320,7 @@ export default function ContactClient() {
               <strong className="font-bold text-zinc-800">Fast 24/7 Response:</strong> Our dedicated customer care representatives are available around the clock to respond to your queries on WhatsApp, Phone, or callback requests.
             </p>
             <p>
-              <strong className="font-bold text-zinc-800">Confidential Booking:</strong> Every inquiry is kept strictly confidential. Your personal details and booking conversations are protected with end-to-end privacy.
+              <strong className="font-bold text-zinc-800">Discreet Booking:</strong> Inquiries are handled discreetly and your contact details are used solely to coordinate your request.
             </p>
             <p>
               <strong className="font-bold text-zinc-800">Pune Local Coverage:</strong> We serve clients across all prime areas in Pune including Koregaon Park, Kalyani Nagar, Viman Nagar, Hinjewadi, Baner, Wakad, Kothrud, and Shivajinagar.
