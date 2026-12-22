@@ -8,43 +8,14 @@ import HomeBelow from "./components/homeBelow";
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.calgirlanjali.in";
 
 export const metadata: Metadata = {
-  title: "Call Girls in Pune | Cal Girl Pune | Anjali Escort Service (24/7 VIP Models)",
-  description: "Pune's trusted escort service & call girls in Pune & PCMC. Verified VIP companions, cash on delivery, zero advance & 24/7 hotel outcalls across Hinjewadi, Koregaon Park, Baner & Viman Nagar.",
-  keywords: [
-    "cal girl",
-    "call girl",
-    "cal girl Pune",
-    "call girl Pune",
-    "call girls in Pune",
-    "Pune call girl service",
-    "Pune call girls",
-    "escort service in Pune",
-    "Pune escort service",
-    "Pune escorts",
-    "escorts in Pune",
-    "calgirlanjali",
-    "Anjali escort service",
-    "pune bus stand escort service",
-    "pune railway station escort",
-    "swargate bus stand escort service",
-    "pcmc escort service",
-    "pcmc call girl",
-    "Hinjewadi call girl",
-    "Koregaon Park call girl",
-    "Viman Nagar call girls",
-    "Baner call girl",
-    "Wakad call girl",
-    "independent escorts Pune",
-    "VIP escorts Pune",
-    "Russian escorts in Pune",
-    "cash on delivery call girl Pune",
-  ],
+  title: "Pune Escort Service & Companions | Anjali Escort Service",
+  description: "Explore independent companions and hotel outcall services in Pune & PCMC. Direct WhatsApp inquiry, transparent rates, and zero advance payment.",
   alternates: {
     canonical: siteUrl,
   },
   openGraph: {
-    title: "Call Girls in Pune | Cal Girl Pune | Anjali Escort Service",
-    description: "Pune's #1 trusted escort service & call girls in Pune & PCMC. 100% verified VIP companions, cash on delivery, zero advance & 24/7 hotel outcalls.",
+    title: "Pune Escort Service & Companions | Anjali Escort Service",
+    description: "Explore independent companions and hotel outcall services in Pune & PCMC. Direct WhatsApp inquiry and zero advance payment.",
     url: siteUrl,
     siteName: "Anjali Escort Service",
     locale: "en_IN",
@@ -54,14 +25,14 @@ export const metadata: Metadata = {
         url: "/images/firstpage.avif",
         width: 1200,
         height: 630,
-        alt: "Call Girls in Pune - Anjali Escort Service",
+        alt: "Anjali Escort Service - Pune Companions",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Call Girls in Pune | Cal Girl Pune | Anjali Escort Service",
-    description: "Pune's #1 trusted escort service & call girls in Pune & PCMC. 100% verified VIP companions, cash on delivery, zero advance & 24/7 hotel outcalls.",
+    title: "Pune Escort Service & Companions | Anjali Escort Service",
+    description: "Explore independent companions and hotel outcall services in Pune & PCMC. Direct WhatsApp inquiry and zero advance payment.",
     images: ["/images/firstpage.avif"],
   },
   robots: {
@@ -421,7 +392,7 @@ export default function Page() {
 
                 {/* Main Heading */}
                 <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.15] text-zinc-900">
-                  <span className="block">Call Girls in Pune &amp;{" "}</span>
+                  <span className="block">Pune Companions &amp;</span>
                   <span className="bg-gradient-to-r from-blue-600 via-blue-500 to-cyan-500 bg-clip-text text-transparent block mt-1">
                     VIP Escort Service
                   </span>
@@ -429,7 +400,7 @@ export default function Page() {
 
                 {/* Description */}
                 <p className="text-base sm:text-lg text-zinc-600 max-w-xl leading-relaxed">
-                  Pune&apos;s 24/7 verified escort service in Pune &amp; PCMC. Discover sophisticated, discreet, and independent VIP companions for hotel outcalls and private meets with zero upfront fees.
+                  Discreet escort and companion services in Pune &amp; PCMC. Explore independent profiles for hotel outcalls and private meets with zero upfront fees.
                 </p>
 
                 {/* Buttons */}
@@ -462,14 +433,14 @@ export default function Page() {
                   </Link>
                 </div>
 
-                {/* Stats */}
+                {/* Key Highlights */}
                 <div className="pt-6 border-t border-zinc-200 flex flex-wrap items-center gap-6 sm:gap-12 text-left">
                   <div>
                     <div className="text-2xl sm:text-3xl font-extrabold text-zinc-900">
-                      100%
+                      Direct
                     </div>
                     <div className="text-xs text-zinc-500 font-medium mt-0.5">
-                      Verified Profiles
+                      Profile Inquiries
                     </div>
                   </div>
 
@@ -487,7 +458,7 @@ export default function Page() {
                       24/7
                     </div>
                     <div className="text-xs text-zinc-500 font-medium mt-0.5">
-                      Availability
+                      Inquiry Support
                     </div>
                   </div>
                 </div>
@@ -512,7 +483,7 @@ export default function Page() {
                   <div className="absolute bottom-4 left-4 px-4 py-2 bg-black/70 backdrop-blur-md rounded-2xl border border-blue-500/30 flex items-center gap-2.5 shadow-lg">
                     <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
                     <span className="text-xs font-bold text-amber-300 tracking-wider uppercase">
-                      100% Real &amp; Verified
+                      Discreet &amp; Direct
                     </span>
                   </div>
                 </div>
