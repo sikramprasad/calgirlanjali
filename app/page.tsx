@@ -187,6 +187,7 @@ export default function Page() {
                       fill="none"
                       stroke="currentColor"
                       viewBox="0 0 24 24"
+                      aria-hidden="true"
                     >
                       <path
                         strokeLinecap="round"
@@ -269,7 +270,7 @@ export default function Page() {
           <div className="space-y-4">
             <div className="flex items-center justify-between">
               <h2 className="text-lg sm:text-xl font-bold text-zinc-900 flex items-center gap-2">
-                <span>🔥</span>
+                <span aria-hidden="true">🔥</span>
                 Popular Searches in Pune
               </h2>
               <Link
@@ -354,7 +355,7 @@ export default function Page() {
             <Link href="/product" className="block">
               <div className="bg-white rounded-2xl p-5 shadow-xs border border-zinc-200 text-center hover:border-blue-500 transition-all cursor-pointer">
                 <h3 className="text-lg font-black text-blue-600 flex items-center justify-center gap-2">
-                  <span>👄</span>
+                  <span aria-hidden="true">👄</span>
                   Call Girls Pune
                 </h3>
               </div>
@@ -363,7 +364,7 @@ export default function Page() {
             <Link href="/product" className="block">
               <div className="bg-white rounded-2xl p-5 shadow-xs border border-zinc-200 text-center hover:border-blue-500 transition-all cursor-pointer">
                 <h3 className="text-lg font-black text-blue-600 flex items-center justify-center gap-2">
-                  <span>💎</span>
+                  <span aria-hidden="true">💎</span>
                   VIP Escorts Pune
                 </h3>
               </div>
@@ -372,7 +373,7 @@ export default function Page() {
             <Link href="/product" className="block">
               <div className="bg-white rounded-2xl p-5 shadow-xs border border-zinc-200 text-center hover:border-blue-500 transition-all cursor-pointer">
                 <h3 className="text-lg font-black text-blue-600 flex items-center justify-center gap-2">
-                  <span>💃</span>
+                  <span aria-hidden="true">💃</span>
                   Russian Escorts Pune
                 </h3>
               </div>
@@ -381,7 +382,7 @@ export default function Page() {
             <Link href="/product" className="block">
               <div className="bg-white rounded-2xl p-5 shadow-xs border border-zinc-200 text-center hover:border-blue-500 transition-all cursor-pointer">
                 <h3 className="text-lg font-black text-blue-600 flex items-center justify-center gap-2">
-                  <span>🎓</span>
+                  <span aria-hidden="true">🎓</span>
                   College Girls Pune
                 </h3>
               </div>

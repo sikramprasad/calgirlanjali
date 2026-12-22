@@ -94,7 +94,7 @@ export default function HeaderPage() {
       </form>
 
       {/* Desktop Navigation Links */}
-      <nav className="hidden md:flex items-center gap-6 lg:gap-8 text-sm font-semibold text-zinc-700 ml-auto">
+      <nav aria-label="Main navigation" className="hidden md:flex items-center gap-6 lg:gap-8 text-sm font-semibold text-zinc-700 ml-auto">
         <Link href="/" className="hover:text-blue-600 transition-colors">
           Home
         </Link>
@@ -180,6 +180,7 @@ export default function HeaderPage() {
           onClick={() => setMenuOpen(!menuOpen)}
           className="md:hidden text-zinc-800 hover:text-blue-600 p-2 rounded-lg transition-colors"
           aria-label="Toggle Menu"
+          aria-expanded={menuOpen}
         >
           <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             {menuOpen ? (
@@ -218,6 +219,7 @@ export default function HeaderPage() {
           <div>
             <button
               onClick={() => setMobileLocationsOpen(!mobileLocationsOpen)}
+              aria-expanded={mobileLocationsOpen}
               className="w-full flex items-center justify-between hover:text-blue-600 py-1 font-medium"
             >
               <span>Locations</span>
