@@ -295,9 +295,9 @@ export const metadata: Metadata = {
   creator: "Anjali Escort Service",
   publisher: "Anjali Escort Service",
   icons: {
-    icon: [{ url: "/images/logo.png", type: "image/png" }],
-    shortcut: ["/images/logo.png"],
-    apple: [{ url: "/images/logo.png", type: "image/png" }],
+    icon: [{ url: "/images/logo.avif", type: "image/avif" }],
+    shortcut: ["/images/logo.avif"],
+    apple: [{ url: "/images/logo.avif", type: "image/avif" }],
   },
   metadataBase: new URL(siteUrl),
   alternates: {
@@ -380,7 +380,7 @@ const jsonLd = {
       "name": "Anjali Escort Service",
       "alternateName": "CalGirl Anjali",
       "url": siteUrl,
-      "logo": `${siteUrl}/images/logo.png`,
+      "logo": `${siteUrl}/images/logo.avif`,
       "image": `${siteUrl}/images/firstpage.avif`,
       "description": "Verified VIP Call Girls & Escort Service in Pune, PCMC, Hinjewadi, Pune Bus Stand & Railway Station with direct WhatsApp and phone booking.",
       "telephone": "+91-9930508064",
@@ -546,9 +546,9 @@ export default function RootLayout({
           <>
             <Script
               src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}
-              strategy="afterInteractive"
+              strategy="lazyOnload"
             />
-            <Script id="google-analytics" strategy="afterInteractive">
+            <Script id="google-analytics" strategy="lazyOnload">
               {`
                 window.dataLayer = window.dataLayer || [];
                 function gtag(){dataLayer.push(arguments);}

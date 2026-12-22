@@ -14,9 +14,11 @@ export default function FooterPage() {
         <div className="lg:col-span-1 space-y-4 pr-2">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2 group">
-            <img
-              src="/images/logo.png"
+            <Image
+              src="/images/logo.avif"
               alt="Anjali Escort Service Logo"
+              width={40}
+              height={40}
               className="w-10 h-10 object-contain flex-shrink-0"
             />
             <div className="flex flex-col leading-none">

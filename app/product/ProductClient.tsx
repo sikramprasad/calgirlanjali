@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
+import Image from "next/image";
 
 import { initialProductsData, ProductItem } from "./productsData";
 import { trackWhatsAppClick, createWhatsAppLink } from "../utils/trackWhatsapp";
@@ -228,17 +229,12 @@ function ProductContent({ isHomePage = false }: { isHomePage?: boolean }) {
 
                   {/* Top Image Box Container */}
                   <Link href={`/product/${product.id}`} className="block relative w-full aspect-[4/4] sm:aspect-[4/5] overflow-hidden bg-zinc-100 cursor-pointer z-10">
-                    <img
+                    <Image
                       src={modelImg}
                       alt={`${product.name} - Cal Girl Pune & Escort in ${product.city}`}
-                      width={400}
-                      height={500}
-                      loading="lazy"
-                      decoding="async"
-                      className="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-700 ease-out"
-                      onError={(e) => {
-                        e.currentTarget.src = fallbackImg;
-                      }}
+                      fill
+                      sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
+                      className="object-cover object-top group-hover:scale-110 transition-transform duration-700 ease-out"
                     />
 
                     {/* Dark gradient overlay for premium feel */}

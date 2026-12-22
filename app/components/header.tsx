@@ -63,9 +63,12 @@ export default function HeaderPage() {
 
       {/* Brand / Logo */}
       <Link href="/" className="flex items-center gap-2 group flex-shrink-0">
-        <img
-          src="/images/logo.png"
+        <Image
+          src="/images/logo.avif"
           alt="Anjali Escort Service Logo"
+          width={40}
+          height={40}
+          priority
           className="w-10 h-10 object-contain flex-shrink-0"
         />
         <div className="flex flex-col leading-none">

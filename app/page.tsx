@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { Metadata } from "next";
 import ProductClient from "./product/ProductClient";
 import HomeBelow from "./components/homeBelow";
@@ -495,15 +496,13 @@ export default function Page() {
               {/* Right Column Image */}
               <div className="lg:col-span-5 relative flex justify-center">
                 <div className="relative w-full max-w-md h-[400px] sm:h-[480px] rounded-3xl overflow-hidden border border-zinc-200 shadow-2xl shadow-blue-900/10 bg-gray-100 group">
-                  <img
+                  <Image
                     src="/images/firstpage.avif"
                     alt="Featured Pune call girls and escort companion"
-                    width={800}
-                    height={960}
-                    loading="eager"
-                    fetchPriority="high"
-                    decoding="async"
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                    fill
+                    priority
+                    sizes="(max-width: 768px) 100vw, 448px"
+                    className="object-cover group-hover:scale-105 transition-transform duration-700"
                   />
 
                   {/* Image Overlay */}
@@ -546,14 +545,12 @@ export default function Page() {
                   className="flex-shrink-0 w-36 sm:w-44 group snap-start block"
                 >
                   <div className="relative h-44 sm:h-52 rounded-2xl overflow-hidden border border-zinc-200 shadow-sm bg-zinc-100 mb-2">
-                    <img
+                    <Image
                       src={search.img}
                       alt={`${search.name} call girls and escorts`}
-                      width={176}
-                      height={208}
-                      loading="lazy"
-                      decoding="async"
-                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                      fill
+                      sizes="(max-width: 640px) 144px, 176px"
+                      className="object-cover group-hover:scale-110 transition-transform duration-500"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent pointer-events-none" />
                     <span className="absolute bottom-2.5 left-2.5 right-2.5 text-xs font-bold text-white leading-tight drop-shadow-md">

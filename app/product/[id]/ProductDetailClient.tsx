@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { ProductItem, initialProductsData } from "../productsData";
 import { getModelSpecsAndDetails, getProductIndex } from "./data";
 import { trackWhatsAppClick, createWhatsAppLink } from "../../utils/trackWhatsapp";
@@ -54,13 +55,13 @@ export default function ProductDetailClient({ product }: ProductDetailClientProp
               className="bg-white border border-pink-100 rounded-3xl overflow-hidden shadow-sm aspect-[3/4] relative max-h-[540px] w-full cursor-pointer group"
               title="Click to view full photo"
             >
-              <img
+              <Image
                 src={details.displayImage}
                 alt={`${product.name} - ${product.city} Escort Model`}
-                className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
-                onError={(e) => {
-                  e.currentTarget.src = `/images/image${(getProductIndex(product) % 16) + 1}.avif`;
-                }}
+                fill
+                priority
+                sizes="(max-width: 1024px) 100vw, 42vw"
+                className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
               />
               {/* Zoom Pill on hover */}
               <div className="absolute bottom-3 right-3 bg-black/60 hover:bg-black/80 backdrop-blur-md text-white text-xs font-semibold px-3 py-1.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1.5 z-10 pointer-events-none">
@@ -275,13 +276,12 @@ export default function ProductDetailClient({ product }: ProductDetailClientProp
                   className="bg-white border border-zinc-200 rounded-3xl overflow-hidden shadow-xs hover:shadow-md transition-all flex flex-col group"
                 >
                   <Link href={`/product/${item.id}`} className="block relative aspect-[3/4] bg-zinc-100 overflow-hidden cursor-pointer">
-                    <img
+                    <Image
                       src={itemDetails.displayImage}
                       alt={`${item.name} in ${item.city}`}
-                      className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300"
-                      onError={(e) => {
-                        e.currentTarget.src = `/images/image${(getProductIndex(item) % 16) + 1}.avif`;
-                      }}
+                      fill
+                      sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
+                      className="object-cover object-top group-hover:scale-105 transition-transform duration-300"
                     />
                     <span className="absolute top-3 left-3 bg-[#ff2d55] text-white text-[11px] font-bold px-3 py-0.5 rounded-full uppercase tracking-wider">
                       {itemDetails.badge}
@@ -351,13 +351,12 @@ export default function ProductDetailClient({ product }: ProductDetailClientProp
             className="relative max-w-2xl max-h-[90vh] overflow-hidden rounded-2xl shadow-2xl border border-white/20"
             onClick={(e) => e.stopPropagation()}
           >
-            <img
+            <Image
               src={details.displayImage}
               alt={product.name}
+              width={800}
+              height={1066}
               className="max-h-[80vh] w-auto max-w-full object-contain rounded-2xl"
-              onError={(e) => {
-                e.currentTarget.src = `/images/image${(getProductIndex(product) % 16) + 1}.avif`;
-              }}
             />
             <div className="absolute bottom-0 inset-x-0 p-4 bg-gradient-to-t from-black/90 via-black/60 to-transparent text-white flex items-center justify-between">
               <div>

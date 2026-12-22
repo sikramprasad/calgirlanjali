@@ -99,7 +99,7 @@ export default async function BlogPostPage({ params }: Props) {
           "name": "Anjali Escort Service",
           "logo": {
             "@type": "ImageObject",
-            "url": `${siteUrl}/images/logo.png`,
+            "url": `${siteUrl}/images/logo.avif`,
           },
         },
         "image": `${siteUrl}/images/firstpage.avif`,

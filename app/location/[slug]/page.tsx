@@ -143,7 +143,7 @@ export default async function LocationPage({ params }: Props) {
     "@type": "LocalBusiness",
     "@id": `${siteUrl}/location/${location.slug}#localbusiness`,
     name: `Anjali Escort Service - ${location.name}`,
-    image: `${siteUrl}/logo.png`,
+    image: `${siteUrl}/images/logo.avif`,
     telephone: "+919930508064",
     url: `${siteUrl}/location/${location.slug}`,
     priceRange: "₹₹₹",
