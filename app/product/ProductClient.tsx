@@ -1,7 +1,6 @@
 "use client";
 
-import React, { useState, useEffect, useRef, Suspense } from "react";
-import { useSearchParams } from "next/navigation";
+import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -12,10 +11,17 @@ import { trackWhatsAppClick, createWhatsAppLink } from "../utils/trackWhatsapp";
 const BATCH_SIZE = 40;
 
 function ProductContent({ isHomePage = false }: { isHomePage?: boolean }) {
-  const searchParams = useSearchParams();
   const [products] = useState<ProductItem[]>(initialProductsData);
   const [searchTerm, setSearchTerm] = useState("");
-  const [selectedCity, setSelectedCity] = useState(() => searchParams.get("city") || "All");
+  const [selectedCity, setSelectedCity] = useState("All");
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const city = params.get("city");
+    if (city) {
+      setSelectedCity(city);
+    }
+  }, []);
 
   // Number of products currently visible (starts at 40)
   const [visibleCount, setVisibleCount] = useState(BATCH_SIZE);
@@ -350,9 +356,7 @@ function ProductContent({ isHomePage = false }: { isHomePage?: boolean }) {
 export default function ProductClient({ isHomePage = false }: { isHomePage?: boolean }) {
   return (
     <div className="min-h-screen flex flex-col bg-zinc-50 font-sans text-zinc-900">
-      <Suspense fallback={null}>
-        <ProductContent isHomePage={isHomePage} />
-      </Suspense>
+      <ProductContent isHomePage={isHomePage} />
     </div>
   );
 }

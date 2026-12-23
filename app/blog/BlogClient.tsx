@@ -28,33 +28,34 @@ export default function BlogClient() {
         
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {blogPosts.map((post) => (
-            <Link
-              key={post.slug}
-              href={`/blog/${post.slug}`}
-              className="group bg-white rounded-3xl border border-zinc-200 p-6 sm:p-8 shadow-xs hover:shadow-xl hover:border-rose-300 transition-all flex flex-col justify-between hover:-translate-y-1"
-            >
-              <div className="space-y-3">
-                <div className="flex items-center justify-between text-xs">
-                  <span className="px-2.5 py-1 bg-rose-50 text-[#ff2d55] font-bold rounded-full border border-rose-100">
-                    {post.category}
-                  </span>
-                  <span className="text-zinc-400 font-medium">
-                    {post.readTime}
-                  </span>
+            <article key={post.slug} className="flex">
+              <Link
+                href={`/blog/${post.slug}`}
+                className="group w-full bg-white rounded-3xl border border-zinc-200 p-6 sm:p-8 shadow-xs hover:shadow-xl hover:border-rose-300 transition-all flex flex-col justify-between hover:-translate-y-1"
+              >
+                <div className="space-y-3">
+                  <div className="flex items-center justify-between text-xs">
+                    <span className="px-2.5 py-1 bg-rose-50 text-[#ff2d55] font-bold rounded-full border border-rose-100">
+                      {post.category}
+                    </span>
+                    <span className="text-zinc-400 font-medium">
+                      {post.readTime}
+                    </span>
+                  </div>
+                  <h2 className="text-lg sm:text-xl font-extrabold text-zinc-900 group-hover:text-[#ff2d55] transition-colors leading-snug">
+                    {post.title}
+                  </h2>
+                  <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+                    {post.summary}
+                  </p>
                 </div>
-                <h2 className="text-lg sm:text-xl font-extrabold text-zinc-900 group-hover:text-[#ff2d55] transition-colors leading-snug">
-                  {post.title}
-                </h2>
-                <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed">
-                  {post.summary}
-                </p>
-              </div>
 
-              <div className="pt-4 border-t border-zinc-100 mt-6 flex items-center justify-between text-xs font-bold text-[#ff2d55]">
-                <span>Read Full Article</span>
-                <span className="group-hover:translate-x-1 transition-transform">→</span>
-              </div>
-            </Link>
+                <div className="pt-4 border-t border-zinc-100 mt-6 flex items-center justify-between text-xs font-bold text-[#ff2d55]">
+                  <span>Read Full Article</span>
+                  <span className="group-hover:translate-x-1 transition-transform">→</span>
+                </div>
+              </Link>
+            </article>
           ))}
         </div>
 
