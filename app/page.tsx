@@ -62,35 +62,6 @@ const topSearches = [
   { name: "Independent Escorts", img: "/images/image4.avif", slug: "kalyani-nagar" },
 ];
 
-const serviceAreas = [
-  { name: "Koregaon Park", slug: "koregaon-park" },
-  { name: "Hinjewadi IT Park", slug: "hinjewadi" },
-  { name: "Pune Railway Station", slug: "pune-railway-station" },
-  { name: "Swargate Bus Stand", slug: "swargate" },
-  { name: "PCMC / Pimpri Chinchwad", slug: "pimpri-chinchwad" },
-  { name: "Pimple Saudagar", slug: "pimple-saudagar" },
-  { name: "Baner High Street", slug: "baner" },
-  { name: "Wakad Escorts", slug: "wakad" },
-  { name: "Kalyani Nagar", slug: "kalyani-nagar" },
-  { name: "Viman Nagar", slug: "viman-nagar" },
-  { name: "Kharadi EON Free Zone", slug: "kharadi" },
-  { name: "Hadapsar", slug: "hadapsar" },
-  { name: "Kothrud", slug: "kothrud" },
-  { name: "Shivajinagar", slug: "shivajinagar" },
-  { name: "Aundh", slug: "aundh" },
-  { name: "Bhosari MIDC", slug: "bhosari" },
-  { name: "Chakan MIDC", slug: "chakan" },
-  { name: "Pune Camp MG Road", slug: "camp-pune" },
-  { name: "Balewadi High Street", slug: "balewadi" },
-  { name: "Bavdhan Chandani Chowk", slug: "bavdhan" },
-  { name: "Katraj Satara Road", slug: "katraj" },
-  { name: "Yerwada Airport Road", slug: "yerwada" },
-  { name: "Wagholi Nagar Road", slug: "wagholi" },
-  { name: "Pashan NDA Road", slug: "pashan" },
-  { name: "Magarpatta City", slug: "magarpatta-city" },
-];
-
-
 const homePageJsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -315,38 +286,24 @@ export default function Page() {
         {/* Popular Areas Section */}
         <section className="px-4 sm:px-6 lg:px-12 max-w-7xl mx-auto my-12 space-y-12">
           <div className="space-y-6">
-            <div className="text-center space-y-2">
+            <div className="text-center space-y-3">
               <p className="text-xs font-bold uppercase tracking-widest text-blue-600">
                 PUNE LOCALITIES &amp; HUBS
               </p>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-zinc-900">
-                Popular Areas for Call Girls in Pune
+                Explore Pune &amp; PCMC Locations
               </h2>
               <p className="text-sm text-zinc-500 max-w-xl mx-auto">
-                Select your area to view verified independent companions near your hotel or residence.
+                Browse our dedicated area directory for Pune and PCMC.
               </p>
-            </div>
-
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3">
-              {serviceAreas.map((area) => (
+              <div className="pt-1">
                 <Link
-                  key={area.slug}
-                  href={`/location/${area.slug}`}
-                  className="bg-white rounded-2xl p-4 border border-zinc-200 shadow-2xs hover:shadow-md hover:border-blue-500 hover:-translate-y-0.5 transition-all flex items-center gap-2.5 group cursor-pointer"
+                  href="/location"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-blue-600 text-white text-sm font-semibold hover:bg-blue-700 transition-colors"
                 >
-                  <svg
-                    className="w-5 h-5 text-blue-500 fill-current group-hover:scale-110 transition-transform flex-shrink-0"
-                    viewBox="0 0 24 24"
-                    aria-hidden="true"
-                  >
-                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
-                  </svg>
-
-                  <span className="text-xs sm:text-sm font-semibold text-zinc-800 group-hover:text-blue-600 transition-colors">
-                    {area.name}
-                  </span>
+                  View All Pune Locations →
                 </Link>
-              ))}
+              </div>
             </div>
           </div>
 
