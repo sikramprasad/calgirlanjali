@@ -40,9 +40,6 @@ export const metadata: Metadata = {
     apple: [{ url: "/images/logo.avif", type: "image/avif" }],
   },
   metadataBase: new URL(siteUrl),
-  alternates: {
-    canonical: siteUrl,
-  },
   openGraph: {
     title: "Call Girls in Pune | Anjali Escort Service | Pune & PCMC Escorts",
     description: "Anjali Escort Service provides professional, elegant, and discreet escort services and verified call girls in Pune & PCMC. 100% Cash on delivery & 24/7 WhatsApp booking.",
@@ -86,7 +83,7 @@ export const metadata: Metadata = {
     "ICBM": "18.5204, 73.8567",
     "coverage": "Pune, Maharashtra, India",
     "distribution": "Global",
-    "rating": "General",
+    "rating": "adult",
     "target": "all",
   },
 };

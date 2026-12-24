@@ -4,7 +4,7 @@ import { puneLocations } from "./location/locationsData";
 import { blogPosts } from "./blog/blogData";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.calgirlanjali.in";
-const SITE_UPDATED_DATE = new Date();
+const SITE_UPDATED_DATE = new Date("2026-12-24T00:00:00.000Z");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
