@@ -13,15 +13,12 @@ const BATCH_SIZE = 40;
 function ProductContent({ isHomePage = false }: { isHomePage?: boolean }) {
   const [products] = useState<ProductItem[]>(initialProductsData);
   const [searchTerm, setSearchTerm] = useState("");
-  const [selectedCity, setSelectedCity] = useState("All");
-
-  useEffect(() => {
-    const params = new URLSearchParams(window.location.search);
-    const city = params.get("city");
-    if (city) {
-      setSelectedCity(city);
+  const [selectedCity, setSelectedCity] = useState(() => {
+    if (typeof window !== "undefined") {
+      return new URLSearchParams(window.location.search).get("city") || "All";
     }
-  }, []);
+    return "All";
+  });
 
   // Number of products currently visible (starts at 40)
   const [visibleCount, setVisibleCount] = useState(BATCH_SIZE);
